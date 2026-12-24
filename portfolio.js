@@ -12,17 +12,141 @@
     current = (current + Number(button.dataset.step) + frames.length) % frames.length;
     frames[current].hidden = false;
   }));
-  function expand(button, parent, collapsed, expanded) {
-    if (!button) return;
-    button.addEventListener('click', () => {
-      const open = parent.classList.toggle('open');
-      button.setAttribute('aria-expanded', String(open));
-      button.firstChild.textContent = open ? expanded : collapsed;
-      if (!open) parent.scrollIntoView({block:'start'});
+  function choices(selector, change) {
+    const buttons = [...document.querySelectorAll(selector)];
+    for (const button of buttons) button.addEventListener('click', () => {
+      for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+      change(button);
     });
   }
-  expand(document.querySelector('.board-more'),document.querySelector('.board'),'Показать все сайты (45)','Свернуть список');
-  expand(document.querySelector('.all-cases'),$('works'),'Показать ещё 42 проекта','Свернуть проекты');
+  function showChannel(channel) {
+    $('lead').hidden = channel !== 'lead';
+    $('viaVK').hidden = channel !== 'viaVK';
+  }
+  choices('[data-channel]', button => showChannel(button.dataset.channel));
+  showChannel('viaVK');
+  document.querySelector('.connect .switch').hidden = false;
+
+  choices('[data-example]', button => {
+    for (const example of document.querySelectorAll('.experiment')) {
+      example.hidden = example.id !== button.dataset.example;
+    }
+  });
+  const money = n => new Intl.NumberFormat('ru-RU').format(n) + ' ₽';
+  choices('[data-tint]', button => {
+    document.querySelector('.foil-color').style.filter = 'hue-rotate(' + button.dataset.tint + 'deg)';
+  });
+  // 102 см, шар хром, конфетти, сердце, звезда и латексный шар
+  if ($('extra')) $('extra').addEventListener('click', e => {
+    const solo = $('balloon').classList.toggle('solo');
+    e.currentTarget.setAttribute('aria-pressed', String(!solo));
+    $('ballCost').value = money(800 + (solo ? 0 : 150 + 150 + 300 + 300 + 120));
+  });
+  choices('[data-amount]', button => { $('cakeCost').value = money(Number(button.dataset.amount)); });
+  if ($('greeting')) {
+    const input = $('greeting'), text = $('lettering');
+    const write = () => {
+      text.textContent = input.value.trim();
+      let size = 8;
+      text.style.fontSize = size + 'cqw';
+      while (size > 2 && (text.scrollHeight > text.clientHeight || text.scrollWidth > text.clientWidth)) {
+        size -= .25;
+        text.style.fontSize = size + 'cqw';
+      }
+    };
+    input.addEventListener('focus', () => input.select());
+    input.addEventListener('input', write);
+    if (window.ResizeObserver) new ResizeObserver(write).observe(text);
+    document.fonts.ready.then(write);
+  }
+
+  const receipt = $('receipt');
+  if (receipt) {
+    for (const button of document.querySelectorAll('.receipt')) {
+      if (!receipt.showModal) { button.hidden = true; continue; }
+      button.onclick = () => {
+        const panel = button.closest('.experiment');
+        const lines = [];
+        if (panel.id === 'balloon') {
+          const color = panel.querySelector('[data-tint][aria-pressed=true]').getAttribute('aria-label');
+          lines.push('Цифра 6, 102 см', 'Цвет — ' + color.toLowerCase(), panel.classList.contains('solo') ? 'Без фонтана' : 'Фонтан из пяти шаров');
+        } else {
+          const weight = panel.querySelector('[data-amount][aria-pressed=true]').textContent;
+          const greeting = $('greeting').value.trim();
+          lines.push('Торт, ' + weight, greeting ? 'Надпись «' + greeting + '»' : 'Без надписи');
+        }
+        receipt.querySelector('.bubble p').textContent = lines.join('\n');
+        receipt.querySelector('strong').textContent = 'Итого ' + panel.querySelector('output').value;
+        receipt.showModal();
+      };
+    }
+  }
+  for (const dialog of document.querySelectorAll('dialog')) {
+    dialog.addEventListener('click', e => {
+      const r = dialog.getBoundingClientRect();
+      if (e.target === dialog && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) dialog.close();
+    });
+  }
+
+  const modal = $('project');
+  if (modal && modal.showModal) {
+    const cases = document.querySelector('.cases'), works = Array.from(cases.children);
+    const filters = document.querySelector('.filters'), grid = document.querySelector('.catalog');
+    const pager = document.querySelector('.pager'), [prev,next] = pager.querySelectorAll('button');
+    let page = 0, selection = works;
+    const count = 6;
+    cases.hidden = true;
+    filters.hidden = grid.hidden = false;
+    function open(work) {
+      work.querySelector('h3').id = 'project-title';
+      modal.append(work);
+      modal.showModal();
+      modal.scrollTop = 0;
+    }
+    modal.querySelector('button').onclick = () => modal.close();
+    modal.addEventListener('close', () => {
+      const work = modal.querySelector('.case');
+      work.querySelector('h3').removeAttribute('id');
+      cases.append(work);
+    });
+    const cards = new Map(works.map(work => {
+      const card = document.createElement('button');
+      card.className = 'preview';
+      card.setAttribute('aria-haspopup','dialog');
+      const stage = work.querySelector('.stage'), title = work.querySelector('h3').textContent;
+      const shot = stage.querySelector('img').cloneNode();
+      shot.alt = '';
+      card.style.cssText = stage.style.cssText;
+      const label = document.createElement('b'), hint = document.createElement('span');
+      label.textContent = title;
+      hint.textContent = work.querySelector('.rev') ? 'Проект и отзыв ↗' : 'Подробнее ↗';
+      card.append(shot,label,hint);
+      card.onclick = () => open(work);
+      return [work,card];
+    }));
+    function render() {
+      const start = page * count;
+      grid.replaceChildren(...selection.slice(start,start+count).map(w => cards.get(w)));
+      prev.disabled = page === 0;
+      next.disabled = start + count >= selection.length;
+      pager.hidden = prev.disabled && next.disabled;
+      pager.querySelector('span').textContent = (start+1)+'–'+Math.min(start+count,selection.length)+' из '+selection.length;
+    }
+    function turn(by) {
+      page += by;
+      render();
+      grid.querySelector('button').focus({preventScroll:true});
+      filters.scrollIntoView({block:'start',behavior:'instant'});
+    }
+    prev.onclick = () => turn(-1);
+    next.onclick = () => turn(1);
+    choices('[data-kind]', button => {
+      page = 0;
+      selection = works.filter(w => w.dataset.kinds.split(' ').includes(button.dataset.kind));
+      render();
+    });
+    render();
+  }
   const {variant,niche} = window.originData || {variant:'none'};
   const variantName = {a:'А',b:'Б',c:'В'}[variant];
   if (variantName) {
@@ -67,7 +191,7 @@
     e.target.value = d ? `+7 (${p[0]}${p[0].length === 3 ? ") " : ""}${p[1]}${p[1].length === 3 ? "-" : ""}${p[2]}${p[2].length === 2 ? "-" : ""}${p[3]}` : "";
   });
   form.addEventListener("submit", async e => {
-    e.preventDefault(); if (btn.disabled || btn.hidden) return;
+    e.preventDefault(); if (form.hidden || btn.disabled || btn.hidden) return;
     const link = form.link.value.trim(), name = form.name.value.trim(), phone = form.phone.value, comment = form.comment.value.trim();
     if (link.length < 4) { err.textContent = "Вставьте ссылку на группу или магазин"; form.link.focus(); return; }
     if (name.length < 2) { err.textContent = "Напишите, как к вам обращаться"; form.name.focus(); return; }
