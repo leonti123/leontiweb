@@ -1,25 +1,27 @@
 <!doctype html>
 <html lang="ru">
 <head>
+<meta name="portfolio-section" content="home">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Леонтий Наумов — сайты для малого бизнеса</title>
-<meta name="description" content="Сайты для малого бизнеса в любом городе России, работаю удалённо. Бесплатный макет на ваших фото, сайт под ключ за 4 000 ₽ со своим доменом и заявками во ВКонтакте. Оплата после запуска.">
+<title>Сайты для малого бизнеса · Леонтий Наумов</title>
+<meta name="description" content="Соберу бесплатный макет с вашими фото и ценами. Откроете на телефоне и увидите, как клиент выберет услугу или оформит заказ. Бесплатный макет без обязательств.">
 <link rel="canonical" href="https://leontiweb.ru/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leontiweb.ru/">
-<meta property="og:title" content="Сайты для малого бизнеса в любом городе">
-<meta property="og:description" content="Бесплатный макет на ваших фото. Сайт под ключ за 4 000 ₽, оплата после запуска. 42 сайта клиентов уже работают.">
+<meta property="og:title" content="Сайты для малого бизнеса">
+<meta property="og:description" content="Соберу бесплатный макет с вашими фото и ценами. Откроете на телефоне и увидите, как клиент выберет услугу или оформит заказ. Бесплатный макет без обязательств.">
 <meta property="og:image" content="https://leontiweb.ru/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F4F0E8">
+<meta name="theme-color" content="#F9F9F6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315120F'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23FFD94A'%3E%D0%9B%3C/text%3E%3C/svg%3E">
 
 
 
 <script>document.documentElement.classList.add("js")</script>
+<script src="origin.js?v=2412"></script>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -29,18 +31,17 @@
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114129348', 'ym');
 
-    ym(114129348, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(114129348, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, params: window.originData, accurateTrackBounce:true, trackLinks:true});
     // Goals: lead = form sent, cta = button to the form, client_site = opened a client site, contact = VK chat, WhatsApp, Telegram or phone
-    window.goal = function(n, p){ try { ym(114129348, 'reachGoal', n, p); } catch (e) {} };
+    window.goal = function(n, p){ try { ym(114129348, 'reachGoal', n, Object.assign({}, window.originData, p)); } catch (e) {} };
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/114129348" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Леонтий Наумов, сайты для малого бизнеса","url":"https://leontiweb.ru/","image":"https://leontiweb.ru/img/og.jpg","telephone":"+79119496835","areaServed":"Россия","priceRange":"от 4 000 ₽","sameAs":["https://vk.ru/club242798044","https://vk.com/ileonti","https://kwork.ru/user/leontiq"]}</script>
-<link rel="stylesheet" href="/portfolio.css">
-<link rel="stylesheet" href="/directions.css">
+<link rel="stylesheet" href="portfolio.css?v=2412">
+<link rel="stylesheet" href="studio.css?v=2412">
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<body data-subject="Все работы"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
@@ -50,44 +51,937 @@
 
 <header class="top" id="top">
   <div class="w nav">
-    <a class="brand" href="#"><img src="img/leonti.webp" alt="" width="40" height="40"><span><b>Леонтий Наумов</b><small>сайты для малого бизнеса</small></span></a>
-    <nav class="links" aria-label="Разделы"><a href="#works">Работы</a><a href="#price">Цена</a><a href="#how">Как работаю</a><a href="#faq">Вопросы</a></nav>
-    <a class="btn btn-ink btn-sm" href="#start">Бесплатный макет</a>
+    <a class="brand" href="/"><img src="img/leonti.webp" alt="" width="40" height="40"><span><b>Леонтий Наумов</b><small>сайты для малого бизнеса</small></span></a>
+    <nav class="links" aria-label="Разделы"><a href="#fields">Направления</a><a href="#works">Работы</a><a href="#price">Цена</a><a href="#how">Как работаю</a><a href="#faq">Вопросы</a></nav>
+    <a class="btn btn-ink btn-sm nav-order" href="#start">Бесплатный макет</a><a href="#fields" class="btn btn-ink btn-sm mobile-dir">Примеры ↓</a>
   </div>
 </header>
 
-<main>
-<section class="hero" id="hero">
-  <div class="w hero-grid">
-    <div>
-      <p class="live"><span class="dot"></span>Сейчас работают 42 сайта клиентов</p>
-      <h1>Сайты для малого <mark>бизнеса</mark> в&nbsp;любом городе</h1>
-      <p class="lead">Сначала соберу бесплатный макет на ваших фото и ценах. Понравится, запущу сайт на вашем домене, и только потом вы платите. Работаю удалённо с любым городом: всё общение во ВКонтакте или мессенджере.</p>
-      <div class="acts">
-        <a class="btn btn-acc" href="#start">Получить бесплатный макет</a>
-        <a class="btn btn-ghost" href="#works">Смотреть работы</a>
-      </div>
-      <dl class="facts">
-        <div><dt>4 000 ₽</dt><dd>сайт под ключ</dd></div>
-        <div><dt>1-2 дня</dt><dd>обычно до запуска</dd></div>
-        <div><dt>0 ₽</dt><dd>предоплаты</dd></div>
-      </dl>
+<main><section class="w spread" id="hero">
+ <div class="opener"><a class="trust" href="#works"><span></span>45 сайтов клиентов</a>
+ <h1>Сайты для малого бизнеса</h1><p>Соберу бесплатный макет с вашими фото и ценами. Откроете на телефоне и увидите, как клиент выберет услугу или оформит заказ.</p></div>
+ <div class="show" aria-label="Примеры сайтов"><div aria-live="polite"><figure class="frame" style="--wash:#c6dcff" >
+ <a class="work-link piece" href="https://100sharov-smolensk.ru/" target="_blank" rel="noopener" aria-label="Открыть проект 100 шаров">
+ <svg class="orbit" viewBox="0 0 640 480" fill="none" aria-hidden="true"><path d="M75 366C-117 277 415 -7 564 42C768 111 172 516 77 395C-5 290 321 75 510 36" stroke="white" stroke-width="4"/><path d="M594 45l7 23 23 6-23 6-7 25-6-25-24-6 24-6zM60 342l7 22 22 8-22 6-7 24-6-24-23-6 23-8z" fill="#ffda52" stroke="#181927" stroke-width="2.8" stroke-linejoin="round"/></svg>
+ <div class="wide-screen"><span><i></i><i></i><i></i>100sharov-smolensk.ru</span><img src="img/smol-desk.webp" alt="" width="1360" height="850" fetchpriority="high"></div>
+ <div class="small-screen"><img src="img/smol-mob.webp" alt="" width="390" height="844" ></div></a>
+ <figcaption><a class="work-link" target="_blank" rel="noopener" href="https://100sharov-smolensk.ru/">100 шаров <svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><span>Сайт клиента</span></figcaption></figure><figure class="frame" style="--wash:#f7d8b7" hidden>
+ <a class="work-link piece" href="https://marinolka.ru/" target="_blank" rel="noopener" aria-label="Открыть проект Маринольки">
+ <svg class="orbit" viewBox="0 0 640 480" fill="none" aria-hidden="true"><path d="M75 366C-117 277 415 -7 564 42C768 111 172 516 77 395C-5 290 321 75 510 36" stroke="white" stroke-width="4"/><path d="M594 45l7 23 23 6-23 6-7 25-6-25-24-6 24-6zM60 342l7 22 22 8-22 6-7 24-6-24-23-6 23-8z" fill="#ffda52" stroke="#181927" stroke-width="2.8" stroke-linejoin="round"/></svg>
+ <div class="wide-screen"><span><i></i><i></i><i></i>marinolka.ru</span><img src="img/marin-desk.webp" alt="" width="1360" height="850" loading="lazy"></div>
+ <div class="small-screen"><img src="img/marin-mob.webp" alt="" width="390" height="844" loading="lazy"></div></a>
+ <figcaption><a class="work-link" target="_blank" rel="noopener" href="https://marinolka.ru/">Маринольки <svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><span>Сайт клиента</span></figcaption></figure><figure class="frame" style="--wash:#f6d5bd" hidden>
+ <a class="work-link piece" href="https://vkusbuket-koltushi.ru/" target="_blank" rel="noopener" aria-label="Открыть проект ВкусБукет">
+ <svg class="orbit" viewBox="0 0 640 480" fill="none" aria-hidden="true"><path d="M75 366C-117 277 415 -7 564 42C768 111 172 516 77 395C-5 290 321 75 510 36" stroke="white" stroke-width="4"/><path d="M594 45l7 23 23 6-23 6-7 25-6-25-24-6 24-6zM60 342l7 22 22 8-22 6-7 24-6-24-23-6 23-8z" fill="#ffda52" stroke="#181927" stroke-width="2.8" stroke-linejoin="round"/></svg>
+ <div class="wide-screen"><span><i></i><i></i><i></i>vkusbuket-koltushi.ru</span><img src="img/tasty-desk.webp" alt="" width="1360" height="850" loading="lazy"></div>
+ <div class="small-screen"><img src="img/tasty-mob.webp" alt="" width="390" height="844" loading="lazy"></div></a>
+ <figcaption><a class="work-link" target="_blank" rel="noopener" href="https://vkusbuket-koltushi.ru/">ВкусБукет <svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><span>Сайт клиента</span></figcaption></figure><figure class="frame" style="--wash:#fbd1df" hidden>
+ <a class="work-link piece" href="https://tortystupino.ru/" target="_blank" rel="noopener" aria-label="Открыть проект Торты Наташи">
+ <svg class="orbit" viewBox="0 0 640 480" fill="none" aria-hidden="true"><path d="M75 366C-117 277 415 -7 564 42C768 111 172 516 77 395C-5 290 321 75 510 36" stroke="white" stroke-width="4"/><path d="M594 45l7 23 23 6-23 6-7 25-6-25-24-6 24-6zM60 342l7 22 22 8-22 6-7 24-6-24-23-6 23-8z" fill="#ffda52" stroke="#181927" stroke-width="2.8" stroke-linejoin="round"/></svg>
+ <div class="wide-screen"><span><i></i><i></i><i></i>tortystupino.ru</span><img src="img/cake-desk.webp" alt="" width="1360" height="850" loading="lazy"></div>
+ <div class="small-screen"><img src="img/cake-mob.webp" alt="" width="390" height="844" loading="lazy"></div></a>
+ <figcaption><a class="work-link" target="_blank" rel="noopener" href="https://tortystupino.ru/">Торты Наташи <svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><span>Сайт клиента</span></figcaption></figure></div><div class="turn"><button aria-label="Предыдущий проект" type="button" data-step="-1">←</button><button aria-label="Следующий проект" type="button" data-step="1">→</button></div></div>
+ <div class="ask"><a href="#start" class="btn btn-acc">Получить бесплатный макет<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><p>Сайт от 4 000 ₽ <span>·</span> Без предоплаты</p></div></section><section class="directory" id="fields"><div class="w"><h2>Примеры для вашего бизнеса</h2><nav aria-label="Сайты по направлениям"><a href="/bukety/"><img loading="lazy" width="72" height="54" src="img/tasty-desk.webp" alt=""><span>Съедобные букеты</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/dekor/"><img loading="lazy" width="72" height="54" src="img/wedding-desk.webp" alt=""><span>Свадебный декор</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/detailing/"><img loading="lazy" width="72" height="54" src="img/det-desk.webp" alt=""><span>Детейлинг</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/shary/"><img loading="lazy" width="72" height="54" src="img/smol-desk.webp" alt=""><span>Воздушные шары</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/konditery/"><img loading="lazy" width="72" height="54" src="img/cake-desk.webp" alt=""><span>Кондитеры</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/animatory/"><img loading="lazy" width="72" height="54" src="img/party-desk.webp" alt=""><span>Аниматоры</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/fotozony/"><img loading="lazy" width="72" height="54" src="img/izh-desk.webp" alt=""><span>Фотозоны</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/cvety/"><img loading="lazy" width="72" height="54" src="img/floral-desk.webp" alt=""><span>Флористы</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/kuhni/"><img loading="lazy" width="72" height="54" src="img/kitchen-desk.webp" alt=""><span>Кухни и мебель</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/foto/"><img loading="lazy" width="72" height="54" src="img/photo-desk.webp" alt=""><span>Фотографы</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a href="/cleaning/"><img loading="lazy" width="72" height="54" src="img/clean-desk.webp" alt=""><span>Клининг</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+</nav></div></section><section class="sec" id="works">
+  <div class="w">
+    <div class="sec-head rv">
+      <p class="eyebrow">Работы</p>
+      <h2>Что я сделал для клиентов</h2>
+      <p class="sub">Сначала три последних запуска. Ещё 42 проекта можно посмотреть ниже.</p>
     </div>
-    <div class="fan" aria-hidden="true">
-      <div class="ph p1"><img src="img/ivanova-mob.webp" alt="" width="440" height="952" decoding="async"></div>
-      <div class="ph p2"><img src="img/elli-mob.webp" alt="" width="440" height="952" decoding="async"></div>
-      <div class="ph p3"><img src="img/stupino-mob.webp" alt="" width="440" height="952" decoding="async"></div>
-      <div class="ph p4"><img src="img/polkadot-mob.webp" alt="" width="440" height="952" decoding="async"></div>
+    <div class="cases"><article class="case">
+ <div class="stage" style="--tint:#c6dcff"><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">100sharov-smolensk.ru</span></div><img src="img/smol-desk.webp" alt="100 шаров на компьютере" loading="lazy"></div>
+ <div class="ph"><img src="img/smol-mob.webp" alt="100 шаров на телефоне" loading="lazy"></div></div>
+ <div><p class="num"><b>1</b><span class="since">с 24 декабря 2026</span></p><h3>100 шаров</h3><p class="who">Воздушные шары и оформление праздников, Смоленск</p>
+ <ul class="did"><li>Подбор набора по возрасту именинника</li><li>Каталог шаров, фонтанов и фотозон</li><li>Корзина с расчётом стоимости и выбором даты</li></ul><div class="case-acts"><a class="btn btn-ink work-link" href="https://100sharov-smolensk.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article>
+<article class="case">
+ <div class="stage" style="--tint:#b9e8dd"><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">shary18.ru</span></div><img src="img/izh-desk.webp" alt="Праздник Проказник на компьютере" loading="lazy"></div>
+ <div class="ph"><img src="img/izh-mob.webp" alt="Праздник Проказник на телефоне" loading="lazy"></div></div>
+ <div><p class="num"><b>2</b><span class="since">с 21 декабря 2026</span></p><h3>Праздник Проказник</h3><p class="who">Гелиевые шары и декор для зала, Ижевск</p>
+ <ul class="did"><li>План расстановки на фотографии площадки</li><li>Размеры композиций и время работы декоратора</li><li>Заявка с фотографией и выбором времени доставки</li></ul><div class="case-acts"><a class="btn btn-ink work-link" href="https://shary18.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article>
+<article class="case">
+ <div class="stage" style="--tint:#f7d8b7"><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">marinolka.ru</span></div><img src="img/marin-desk.webp" alt="Маринольки на компьютере" loading="lazy"></div>
+ <div class="ph"><img src="img/marin-mob.webp" alt="Маринольки на телефоне" loading="lazy"></div></div>
+ <div><p class="num"><b>3</b><span class="since">с 21 декабря 2026</span></p><h3>Маринольки</h3><p class="who">Имбирные пряники Ольги Яковлевой, Самара</p>
+ <ul class="did"><li>Подбор подарков по бюджету и количеству человек</li><li>Наборы для росписи и выездные мастер-классы</li><li>Заказ именных пряников к выбранной дате</li></ul><div class="case-acts"><a class="btn btn-ink work-link" href="https://marinolka.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div></div></article>
+
+
+      <article class="case">
+        <div class="stage rv" style="--tint:#FAD3D4">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortyvladimir.ru</span></div><img src="img/vladimir-desk.webp" alt="Главная страница сайта Торты во Владимире" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/vladimir-mob.webp" alt="Сайт Торты во Владимире на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>4</b><span class="since">работает с 10 декабря 2026</span></p>
+          <h3>Торты во Владимире</h3>
+          <p class="who">Ольга с семьёй печёт торты с 2015 года: свадебные, детские и торты-сюрпризы, Владимир</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте на 2,7 тыс. подписчиков, своего сайта не было.</p>
+          <ul class="did">
+            <li>Галерея тортов из группы с фильтрами по поводу</li>
+            <li>Шесть любимых начинок: клик по начинке попадает в заявку</li>
+            <li>Калькулятор: гости, повод, вес, ярусы и цена без оформления</li>
+            <li>Цены на торты, капкейки и кейк-попсы, бесплатная доставка по городу</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Отличная работа. Сайт работает. Благодарим.</p><footer>Ольга, <a href="https://vk.ru/wall-242798044_58?reply=61" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://tortyvladimir.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_58" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F7D774">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>pryanikesh.ru</span></div><img src="img/pryanik-desk.webp" alt="Главная страница сайта Пряник_ешь" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/pryanik-mob.webp" alt="Сайт Пряник_ешь на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>5</b><span class="since">работает с 16 ноября 2026</span></p>
+          <h3>Пряник_ешь</h3>
+          <p class="who">Марианна, имбирные пряники ручной работы: новогодние наборы и пряники с логотипом для компаний, Петербург</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте и Авито, своего сайта не было.</p>
+          <ul class="did">
+            <li>Выбор повода и витрина с кнопкой «В заказ»: список пряников уходит одной заявкой</li>
+            <li>Блок для компаний: логотип на прянике, тираж и примерная цена</li>
+            <li>Работы прошлых сезонов с кнопкой «Хочу такой»</li>
+            <li>Рассказ о мастерской, отзывы, самовывоз и доставка</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Благодарю за отличную работу. Сайт мне очень нравится. Всё очень быстро и качественно. С Вами приятно работать.</p><footer>Марианна, <a href="https://vk.ru/wall-242798044_43?reply=54" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://pryanikesh.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_43" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F4C9C4">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>shokodar.ru</span></div><img src="img/shokodar-desk.webp" alt="Главная страница сайта ШокоДар" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/shokodar-mob.webp" alt="Сайт ШокоДар на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>6</b><span class="since">работает с 4 декабря 2026</span></p>
+          <h3>ШокоДар</h3>
+          <p class="who">Юлия, 11 лет собирает букеты и торты из конфет, мужские и ореховые подарки, клубнику в шоколаде, Мытищи</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте.</p>
+          <ul class="did">
+            <li>Подбор подарка: гость разворачивает три конфеты, выбирает, кому и на какую сумму</li>
+            <li>Каталог на 179 работ с ценами и кнопкой «+» в заявку</li>
+            <li>Блок «Что внутри цветка» и подарки по профессиям</li>
+            <li>Новогодний раздел, отзывы, советы по хранению</li>
+            <li>Вход для мастера, заявки в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Сайт очень понравился. Сама с интересом игралась с кнопочками и открывала конфетки. Благодарю. Не запланированно получила прекрасный сайт.</p><footer>Юлия, <a href="https://vk.ru/wall-242798044_50?reply=53" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://shokodar.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_50" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EBD3E8">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladost-v-radost-spb.ru</span></div><img src="img/sladost-desk.webp" alt="Главная страница сайта Сладость в Радость" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/sladost-mob.webp" alt="Сайт Сладость в Радость на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>7</b><span class="since">работает с 21 ноября 2026</span></p>
+          <h3>Сладость в Радость</h3>
+          <p class="who">Ирина, пряничный мастер: расписные пряники, наборы, шкатулки и мастер-классы, Петербург</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с витриной, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог из витрины ВКонтакте: 55 пряников и наборов с ценами, разделы по праздникам</li>
+            <li>Расчёт наборов для класса и коллег: формат, повод и количество, сумма сразу в заявку</li>
+            <li>Пряничные шкатулки с открывающейся крышкой и рисовалка: можно расписать пряник глазурью прямо на сайте</li>
+            <li>Режим мастера: Ирина сама меняет тексты, цены, фото и пряники в каталоге</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий, спасибо большое. Это мой первый опыт. Мне очень всё нравится. Сделано всё очень быстро и с приемлемой оплатой.</p><footer>Ирина, <a href="https://vk.ru/wall-242798044_36?reply=37" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://sladost-v-radost-spb.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_36" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F9D9E5">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>malinka-zefir.ru</span></div><img src="img/malinka-desk.webp" alt="Главная страница сайта Малинка" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/malinka-mob.webp" alt="Сайт Малинка на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>8</b><span class="since">работает с 15 ноября 2026</span></p>
+          <h3>Малинка</h3>
+          <p class="who">Оксана, фудфлорист: зефирные букеты на своих ягодах, коробочки и шоколадные наборы, Петербург</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с работами, своего сайта не было.</p>
+          <ul class="did">
+            <li>Первый экран в стиле её группы: эмблема с малиной и фото Оксаны с букетом</li>
+            <li>Каталог из 134 работ с ценами и подборками «маме», «любимой», «коллегам»</li>
+            <li>Конструктор букета: форма, размер, цветы, вкусы и начинка сразу в заявку</li>
+            <li>Режим мастера: Оксана сама меняет тексты, цены и фото, а новые посты из группы ВК сами появляются на сайте</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика. От макета до запуска за один день</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Спасибо большое за Ваш труд. Всё чётко, быстро, красиво. Леонтий, молодец! Очень порядочный! Всем рекомендую!!! Сайт сделан быстро Благодарю!!!</p><footer>Оксана, <a href="https://vk.ru/wall-242798044_33?reply=34" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://malinka-zefir.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_33" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EFE1DA">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>vashkonditer.ru</span></div><img src="img/konditer-desk.webp" alt="Главная страница сайта Ваш кондитер" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/konditer-mob.webp" alt="Сайт Ваш кондитер на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>9</b><span class="since">работает с 15 ноября 2026</span></p>
+          <h3>Ваш кондитер</h3>
+          <p class="who">Ольга, домашние торты, бенто, капкейки и зефир, Разбегаево</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте, заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>Минималистичный дизайн в бежево-розовых тонах, как хотела Ольга</li>
+            <li>Начинки с фото в разрезе, составом и ценой за килограмм</li>
+            <li>Расчёт торта: начинка, вес и оформление, примерная цена сразу уходит в заявку</li>
+            <li>Галерея из 50 работ с фильтрами и новогодняя витрина с зефирной ёлочкой</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопки MAX и WhatsApp, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Огромное спасибо Вам за работу, я в восторге! Все, кто увидел сайт, тоже заценили</p><footer>Ольга, <a href="https://vk.ru/wall-242798044_29?reply=31" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://vashkonditer.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_29" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EADDE3">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladkaya-mechta-spb.ru</span></div><img src="img/mechta-desk.webp" alt="Главная страница сайта Сладкая Мечта" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/mechta-mob.webp" alt="Сайт Сладкая Мечта на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>10</b><span class="since">работает с 14 ноября 2026</span></p>
+          <h3>Сладкая Мечта</h3>
+          <p class="who">Наталья Мальцева, кондитер-декоратор 5 разряда: 3D и арт-торты, бенто, ПП и веган десерты</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с 1 100 подписчиками и больше 300 работ в каталоге, но своего сайта не было.</p>
+          <ul class="did">
+            <li>Сайт в стиле галереи: торты в золотых рамах, работы разбиты на залы по поводам</li>
+            <li>Игра «Это торт?»: угадайте, где торт, а где настоящая вещь</li>
+            <li>Калькулятор: начинка, покрытие и вес, примерная цена сразу уходит в заявку</li>
+            <li>Новогодняя витрина и режим мастера: Наталья сама меняет работы и цены</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий, спасибо большое!</p><footer>Наталья, <a href="https://vk.ru/wall-242798044_24?reply=25" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://sladkaya-mechta-spb.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_24" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F6E1C4">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>lutiki-bukety.ru</span></div><img src="img/lutiki-desk.webp" alt="Главная страница сайта Лютики" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/lutiki-mob.webp" alt="Сайт Лютики на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>11</b><span class="since">работает с 14 ноября 2026</span></p>
+          <h3>Лютики</h3>
+          <p class="who">Евгения, съедобные букеты из колбас и сыров, раков, ягод и сладостей, Горелово</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с магазином, заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>На первом экране сама Евгения со своим букетом</li>
+            <li>Каталог из 61 работы с ценами, фильтрами по составу и форматам</li>
+            <li>Подбор подарка за четыре вопроса: кому, повод, что любит, бюджет</li>
+            <li>Режим мастера: Евгения сама добавляет букеты, фото, размеры и цены</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий, огромное вам спасибо за прекрасно сделанный сайт!</p><footer>Евгения, <a href="https://vk.ru/wall-242798044_23?reply=28" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://lutiki-bukety.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_23" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#E3E9D6">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>golubchenko-desserts.ru</span></div><img src="img/golub-desk.webp" alt="Главная страница сайта Десерты на любой вкус" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/golub-mob.webp" alt="Сайт Десерты на любой вкус на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>12</b><span class="since">работает с 13 ноября 2026</span></p>
+          <h3>Десерты на любой вкус</h3>
+          <p class="who">Елена Голубченко, бисквитные торты с сахарными цветами и пирожные-обманки, Всеволожск</p>
+          <p class="was"><b>Было:</b> магазин ВКонтакте с рейтингом 5,0, 35 товаров и больше 60 клипов, но своего сайта не было.</p>
+          <ul class="did">
+            <li>Сайт в стиле выставки: десерты в рамах, каталог из шести залов</li>
+            <li>Расчёт торта на гостей: кусочек, начинка и декор, сразу вес и цена</li>
+            <li>Зал обманок: пирожное разрезается прямо на сайте</li>
+            <li>Сайт сам подтягивает новые клипы и записи из группы</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопка WhatsApp, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий - профессионал! Оперативно, спокойно с креативом сделал для меня сайт, которого мне так не хватало! Обязательно буду рекомендовать этого специалиста! Успеха во всех начинаниях, Леонтий!</p><footer>Елена, <a href="https://vk.ru/wall-242798044_19?reply=20" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://golubchenko-desserts.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_19" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F3E4CF">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>dom-vypechka.ru</span></div><img src="img/vypechka-desk.webp" alt="Главная страница сайта Домашняя выпечка, просто и со вкусом" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/vypechka-mob.webp" alt="Сайт Домашняя выпечка, просто и со вкусом на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>13</b><span class="since">работает с 13 ноября 2026</span></p>
+          <h3>Просто и со вкусом</h3>
+          <p class="who">Кристина, домашняя выпечка: шарлотка, чизкейки, пирожки, хачапури, лазанья</p>
+          <p class="was"><b>Было:</b> молодая группа ВКонтакте на 35 подписчиков, заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>Дизайн в стиле кухонной тетради в клетку: записи от руки, наклейка с её словами, цены обведены ручкой</li>
+            <li>Меню из 18 позиций с ценами и фильтрами: к чаю, чизкейки и торты, сытное</li>
+            <li>Позиции складываются в записку, сумма считается сама, заявка уходит одной кнопкой</li>
+            <li>Тест «Какой вы пирог» и раздел «Что я пекла для своих»: 22 фото из группы, можно попросить повторить</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Благодарю за проделанную работу! Мне все понравилось сразу, не пожалела, что сделали такой классный сайт! Леонтий четко и грамотно ответил на мои вопросы, и в принципе понял концепцию сайта и то, что я делаю. Всем советую специалиста Леонтия</p><footer>Кристина, <a href="https://vk.ru/wall-242798044_18?reply=35" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://dom-vypechka.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_18" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#DCEAE2">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>dari-ne-cvety.ru</span></div><img src="img/dari-desk.webp" alt="Главная страница сайта Дари не цветы" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/dari-mob.webp" alt="Сайт Дари не цветы на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>14</b><span class="since">работает с 10 ноября 2026</span></p>
+          <h3>Дари не цветы</h3>
+          <p class="who">Дарья, съедобные букеты, корзины и подарочные наборы, Красногвардейский район</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с 676 работами и рейтингом 5,0, больше 70 отзывов на Авито, но заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>Подбор по бюджету: ползунок суммы и фильтры по вкусу, поводу и упаковке над 123 работами с ценами</li>
+            <li>Калькулятор новогодних подарков для коллективов: скидка за ранний заказ и за количество считается сразу</li>
+            <li>Раздел про упаковку: букет, корзина, коробка, ящик, сердце</li>
+            <li>Отзывы из переписки и лента отзывов с Авито</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопки WhatsApp и MAX, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий молодец! Очень оперативно создал сайт, учел все пожелания, внес все коррективы, всегда на связи. Все понятно и оперативно! Итог работы отличный, я довольна. Рекомендую</p><footer>Дарья, <a href="https://vk.ru/wall-242798044_14?reply=15" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://dari-ne-cvety.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_14" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F5E0EB">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>marianna-torty.ru</span></div><img src="img/marianna-desk.webp" alt="Главная страница сайта Торты Марианны" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/marianna-mob.webp" alt="Сайт Торты Марианны на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>15</b><span class="since">работает с 8 ноября 2026</span></p>
+          <h3>Торты Марианны</h3>
+          <p class="who">Марианна, торты, пряники и шоколад на заказ, бульвар Новаторов</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте, заказы только через сообщения, своего сайта не было. Макет, правки и запуск уложились в один день.</p>
+          <ul class="did">
+            <li>57 тортов по разделам, цена от 2 500 ₽ за кг видна сразу</li>
+            <li>25 начинок в разрезе: настоящее фото и схема слоёв у каждой</li>
+            <li>Корпусные десерты, бенто, закусочные торты и новогодняя витрина</li>
+            <li>Калькулятор торта: вес и начинка, расчёт уходит в заявку</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Мне все очень понравилось. Все объясняет очень понятно. Все время на связи. Спасибо большое! Буду рекомендовать!</p><footer>Марианна, <a href="https://vk.ru/wall-242798044_9?reply=10" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://marianna-torty.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_9" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EFE7D8">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortishki-irishki.ru</span></div><img src="img/irishka-desk.webp" alt="Главная страница сайта Тортишки от Иришки" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/irishka-mob.webp" alt="Сайт Тортишки от Иришки на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>16</b><span class="since">работает с 8 ноября 2026</span></p>
+          <h3>Тортишки от Иришки</h3>
+          <p class="who">Ирина Брико, свадебные и праздничные торты, Осиновая Роща</p>
+          <p class="was"><b>Было:</b> 1,7 тыс. подписчиков и рейтинг 5,0 по 18 отзывам ВКонтакте, но заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>Конструктор свадебного торта: гости, ярусы, покрытие и декор, торт рисуется на экране и сразу считается цена</li>
+            <li>66 работ по разделам: свадьбы, взрослым, детям, бенто, капкейки</li>
+            <li>22 начинки с фильтрами: ягодные, шоколадные, без сахара и глютена</li>
+            <li>Понятный прайс, отзывы из группы, самовывоз на карте</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Все сделал быстро, понятно объяснил и все время был на связи, приятно было работать. Буду рекомендовать знакомым</p><footer>Ирина, <a href="https://vk.ru/wall-242798044_8?reply=12" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://tortishki-irishki.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_8" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F3E1E5">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladkiy-akcent.ru</span></div><img src="img/sladkiy-desk.webp" alt="Главная страница сайта Сладкий акцент" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/sladkiy-mob.webp" alt="Сайт Сладкий акцент на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>17</b><span class="since">работает с 7 ноября 2026</span></p>
+          <h3>Сладкий акцент</h3>
+          <p class="who">Оксана Башилова, торты и десерты на заказ у метро Звёздная</p>
+          <p class="was"><b>Было:</b> 763 подписчика в группе ВКонтакте, заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>46 работ по разделам: торты, мини-торты, бенто</li>
+            <li>17 начинок с фото в разрезе и 9 видов десертов с ценами</li>
+            <li>Конструктор заказа: формат, вес и начинка, сайт сразу считает сумму и порции</li>
+            <li>Доставка и самовывоз на карте, заявки сразу в сообщения ВКонтакте</li>
+            <li>Свой домен, Яндекс Метрика с подсчётом заявок и звонков</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Спасибо большое за такую оперативную работу! Очень рада, что теперь у меня есть сайт</p><footer>Оксана, <a href="https://vk.ru/wall-242798044_5?reply=6" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://sladkiy-akcent.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_5" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F4E5F0">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>anyutiny-deserty.ru</span></div><img src="img/anyuta-desk.webp" alt="Главная страница сайта Анютины десерты" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/anyuta-mob.webp" alt="Сайт Анютины десерты на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>18</b><span class="since">работает со 2 ноября 2026</span></p>
+          <h3>Анютины десерты</h3>
+          <p class="who">Анна, торты, бенто и зефир на заказ у проспекта Непокорённых</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было. От макета до запуска прошло два дня.</p>
+          <ul class="did">
+            <li>Цены на 16 десертов: бенто, капкейки, зефир, эклеры, пряники</li>
+            <li>56 работ в 8 разделах: для неё, для него, детские, праздники</li>
+            <li>Конструктор вкуса: бисквит, начинка и шапочка на выбор</li>
+            <li>Калькулятор веса торта на число гостей</li>
+            <li>Заявки сразу в личные сообщения ВКонтакте, свой домен</li>
+          </ul>
+          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Спасибо огромное! Быстро и чётко все объяснили, сделали макет бесплатно и полностью внесли все поправки, которые я хотела. Прекрасная работа, всем советую</p><footer>Анюта Тарасова, <a href="https://vk.ru/wall-242798044_3?reply=27" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
+          <div class="case-acts"><a class="btn btn-ink" href="https://anyutiny-deserty.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_3" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F9D6DC">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortivanova38.ru</span></div><img src="img/ivanova-desk.webp" alt="Главная страница сайта Анна Иванова" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/ivanova-mob.webp" alt="Сайт Анна Иванова на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>19</b><span class="since">работает с 20 декабря 2026</span></p>
+          <h3>Анна Иванова</h3>
+          <p class="who">Анна, домашний кондитер: торты, бенто, донат-кейки и ПП-десерты, Иркутск</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с фото тортов, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог с фильтрами: торты, бенто, донат-кейки, ПП-десерты, к чаю</li>
+            <li>Корзина «Мой заказ»: в одну заявку можно собрать несколько десертов</li>
+            <li>Разрезы донат-кейков по вкусам, рассказ о себе и отзывы</li>
+            <li>Режим мастера: Анна сама меняет каталог и цены</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://tortivanova38.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_66" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#E9D9CB">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tesamyekonfety.ru</span></div><img src="img/konfety-desk.webp" alt="Главная страница сайта ТеСамыеКонфеты" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/konfety-mob.webp" alt="Сайт ТеСамыеКонфеты на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>20</b><span class="since">работает с 19 декабря 2026</span></p>
+          <h3>ТеСамыеКонфеты</h3>
+          <p class="who">Алексей, шоколадные конфеты ручной работы на бельгийском шоколаде, Тверь</p>
+          <p class="was"><b>Было:</b> прайс картинками и фото в группе ВКонтакте.</p>
+          <ul class="did">
+            <li>Прайс на 14 разделов с фото, новинками и PDF для скачивания</li>
+            <li>Таблица всех цен: коробки на 4, 9, 16 и 25 конфет</li>
+            <li>Галерея по альбомам, состав шоколада и все начинки</li>
+            <li>Сезонные темы оформления, режим мастера: цены, фото и фон он меняет сам</li>
+            <li>Заказ приходит во ВКонтакте, вопрос на почту, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://tesamyekonfety.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_65" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F6D9CF">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortystupino.ru</span></div><img src="img/stupino-desk.webp" alt="Главная страница сайта Торты Наташи" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/stupino-mob.webp" alt="Сайт Торты Наташи на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>21</b><span class="since">работает с 19 декабря 2026</span></p>
+          <h3>Торты Наташи</h3>
+          <p class="who">Наталья, кондитер 5 разряда: домашние торты, бенто и меренговые рулеты, Ступино</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте и переписка, своего сайта не было.</p>
+          <ul class="did">
+            <li>Конструктор торта: формат, вес, начинка, декор и чек с доставкой</li>
+            <li>Форматы и цены, 11 начинок, работы, диплом и сертификаты</li>
+            <li>Отсчёт до Нового года и подписка на акции и свободные даты</li>
+            <li>Режим мастера: Наталья сама меняет цены и тексты</li>
+            <li>Заявки в бот MAX с напоминаниями клиентам, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://tortystupino.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_64" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EDE3D0">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladkaya-elli.ru</span></div><img src="img/elli-desk.webp" alt="Главная страница сайта Сладкая Элли" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/elli-mob.webp" alt="Сайт Сладкая Элли на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>22</b><span class="since">работает с 19 декабря 2026</span></p>
+          <h3>Сладкая Элли</h3>
+          <p class="who">Элеонора, зефирные букеты и коробочки, торты и северные козули, Архангельск</p>
+          <p class="was"><b>Было:</b> витрина и посты в группе ВКонтакте.</p>
+          <ul class="did">
+            <li>Каталог на 32 позиции с ценами: отмеченное попадает в заявку</li>
+            <li>Новогодние подарки и подборки «Кому дарят чаще всего»</li>
+            <li>Калькуляторы козуль и торта на гостей, истории-кружочки как во ВКонтакте</li>
+            <li>Режим мастера: Элеонора сама меняет цены, фото и истории</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://sladkaya-elli.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_63" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F8D5DF">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>polkadotcake.ru</span></div><img src="img/polkadot-desk.webp" alt="Главная страница сайта PolkaDot" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/polkadot-mob.webp" alt="Сайт PolkaDot на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>23</b><span class="since">работает с 19 декабря 2026</span></p>
+          <h3>PolkaDot</h3>
+          <p class="who">Мария, свадебные, детские торты и бенто с 2018 года, Челябинск</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте на 1,4 тыс. подписчиков, своего сайта не было.</p>
+          <ul class="did">
+            <li>Галерея работ с фильтрами: бенто, детские, свадебные, праздничные</li>
+            <li>11 начинок с ценой и кнопкой «В расчёт»</li>
+            <li>Калькулятор веса торта на гостей и свадебный раздел</li>
+            <li>Отзывы из группы, самовывоз в Парковом и доставка</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://polkadotcake.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_62" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F3D3D6">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>topbuket63.ru</span></div><img src="img/topbuket-desk.webp" alt="Главная страница сайта Топ Букет" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/topbuket-mob.webp" alt="Сайт Топ Букет на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>24</b><span class="since">работает с 15 декабря 2026</span></p>
+          <h3>Топ Букет</h3>
+          <p class="who">Кристина, студия съедобных букетов: клубника в шоколаде, ягодные букеты и корзины, Самара</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с каталогом, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог с фильтрами: наборы из клубники, букеты, фруктовые корзины</li>
+            <li>Первый экран с каруселью букетов, готовность от 30 минут и доставка по Самаре</li>
+            <li>Раздел корпоративных подарков и отзывы из группы</li>
+            <li>Режим мастера: Кристина сама меняет состав и цены</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://topbuket63.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_60" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#DCD3EA">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>natahappycake37.ru</span></div><img src="img/nata-desk.webp" alt="Главная страница сайта Nata Happy Cake" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/nata-mob.webp" alt="Сайт Nata Happy Cake на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>25</b><span class="since">работает с 13 декабря 2026</span></p>
+          <h3>Nata Happy Cake</h3>
+          <p class="who">Наталия, 6 лет печёт торты, бенто и пирожные эскимо, Иваново</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог с ценами от 350 ₽: бенто, торты и десерты</li>
+            <li>Новогодний блок с подборками и портфолио с фильтрами по темам</li>
+            <li>Заявка на торт: начинка, вес, дата и фото декора</li>
+            <li>Режим мастера: Наталия сама меняет цены и тексты</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://natahappycake37.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_59" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EFD9DB">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>джембулочка.рф</span></div><img src="img/jem-desk.webp" alt="Главная страница сайта Джем&amp;Булочка" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/jem-mob.webp" alt="Сайт Джем&amp;Булочка на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>26</b><span class="since">работает с 7 декабря 2026</span></p>
+          <h3>Джем&amp;Булочка</h3>
+          <p class="who">Ирада, кондитер из Серпухова: торты и десерты по поводу и без</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с отзывами 5,0, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог тортов и десертов с ценами из группы</li>
+            <li>Калькулятор «сколько торта нужно»: гости, дети и наглядный вес</li>
+            <li>Меню из 16 начинок с составом и фильтрами</li>
+            <li>Режим мастера: Ирада сама меняет тексты и цены</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://xn--80abiee0aggu2c6b.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_57" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#D3E2EE">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>termobalkon.ru</span></div><img src="img/balkon-desk.webp" alt="Главная страница сайта Балкон мечты" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/balkon-mob.webp" alt="Сайт Балкон мечты на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>27</b><span class="since">работает с 6 декабря 2026</span></p>
+          <h3>Балкон мечты</h3>
+          <p class="who">Дмитрий, 12 лет делает тёплое остекление и отделку балконов, Санкт-Петербург</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с фото объектов, своего сайта не было.</p>
+          <ul class="did">
+            <li>Тепловизор: интерактивная схема, как остекление, утепление и тёплый пол меняют тепло</li>
+            <li>28 смет реальных объектов с фото, адресом и ценой, фильтр по типу работ</li>
+            <li>Калькулятор балкона и блоки про стекло и материалы отделки</li>
+            <li>Режим мастера: Дмитрий сам меняет цены и тексты</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://termobalkon.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_56" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F3D1E4">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>cakesvictoria.ru</span></div><img src="img/victoria-desk.webp" alt="Главная страница сайта Cakes Victoria" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/victoria-mob.webp" alt="Сайт Cakes Victoria на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>28</b><span class="since">работает с 5 декабря 2026</span></p>
+          <h3>Cakes Victoria</h3>
+          <p class="who">Виктория, авторские торты и 3D-фигуры из шоколада, Североморск</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте на 2,7 тыс. подписчиков, своего сайта не было.</p>
+          <ul class="did">
+            <li>Свадебные, детские и 3D-торты с ценами от 2 800 ₽</li>
+            <li>Калькулятор: гости, торт, кусочек, вес, ярусы и цена</li>
+            <li>Меню из 29 начинок с составом и размером</li>
+            <li>Галерея работ из группы с фильтрами по темам</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://cakesvictoria.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_55" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F9DDE5">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>торты-ок.рф</span></div><img src="img/tortyok-desk.webp" alt="Главная страница сайта Торты ОК" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/tortyok-mob.webp" alt="Сайт Торты ОК на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>29</b><span class="since">работает с 5 декабря 2026</span></p>
+          <h3>Торты ОК</h3>
+          <p class="who">Оксана, домашний кондитер: торты, бенто, капкейки, а ещё гастробоксы, брускетты и перепечи, Ижевск</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Переключатель «Сладкое / Закуски»: меню на странице меняется вместе с ним</li>
+            <li>Меню и цены из каталога группы, у каждой позиции фото и состав</li>
+            <li>Прайс на декор и начинки в разрезе с ценой за килограмм</li>
+            <li>Новогодняя предзапись, работы, отзывы и частые вопросы</li>
+            <li>Вход для мастера, заявки в сообщения ВКонтакте, домен на русском, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://xn----ttbkbikc6e.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_52" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EBC7D3">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>katescake.ru</span></div><img src="img/katescake-desk.webp" alt="Главная страница сайта Kate's cake" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/katescake-mob.webp" alt="Сайт Kate's cake на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>30</b><span class="since">работает с 5 декабря 2026</span></p>
+          <h3>Kate's cake</h3>
+          <p class="who">Екатерина, домашняя кондитерская: свадебные торты, торты на праздник, бенто и меренговые рулеты, Омск</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог тортов на праздник, свадебных, бенто и десертов с ценами</li>
+            <li>Вкусовой компас: двигаешь вишенку к своему вкусу и получаешь начинку</li>
+            <li>Отдельный раздел свадебных тортов</li>
+            <li>Работы, рассказ о кондитере, отзывы, самовывоз и доставка</li>
+            <li>Вход для мастера, заявки в ВКонтакте и на почту, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://katescake.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_51" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#FFC8D8">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>лакомое-счастье.рф</span></div><img src="img/lakomoe-desk.webp" alt="Главная страница сайта Лакомое Счастье" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/lakomoe-mob.webp" alt="Сайт Лакомое Счастье на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>31</b><span class="since">работает с 4 декабря 2026</span></p>
+          <h3>Лакомое Счастье</h3>
+          <p class="who">Анастасия, торты и бенто с 2021 года, срочные бенто за 3–4 часа, Саратов и Энгельс</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Витрина тортов и бенто из группы с ценами</li>
+            <li>Конструктор подарка: размер, начинка, лента и надпись, а потом гость развязывает бант</li>
+            <li>Начинки с ценой за килограмм и калькулятор стоимости торта</li>
+            <li>Рассказ о кондитере, отзывы, самовывоз и доставка</li>
+            <li>Вход для мастера, заявки в сообщения ВКонтакте, домен на русском, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://xn----7sbbsc0afkrb9abn1e1d.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_49" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F6D9EC">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>shary-zontik.ru</span></div><img src="img/zontik-desk.webp" alt="Главная страница сайта Зонтик" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/zontik-mob.webp" alt="Сайт Зонтик на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>32</b><span class="since">работает с 1 декабря 2026</span></p>
+          <h3>Зонтик</h3>
+          <p class="who">Марина, студия воздушных шаров с 2014 года: фонтаны с цифрами, коробки-сюрпризы, фотозоны и свой лофт, Всеволожск</p>
+          <p class="was"><b>Было:</b> каталог и заказы в группе ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог: 71 позиция из группы с ценами и составом</li>
+            <li>Конструктор фонтана: шары, цвета, надпись и цифра, цена считается сразу</li>
+            <li>Таблица «Сколько летают шары»</li>
+            <li>Фотозоны, прокат оборудования, магазин, свой лофт, отзывы и доставка</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://shary-zontik.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_48" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F2D9DD">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>slastyvdom.ru</span></div><img src="img/slasti-desk.webp" alt="Главная страница сайта Сласти в дом" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/slasti-mob.webp" alt="Сайт Сласти в дом на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>33</b><span class="since">работает с 24 ноября 2026</span></p>
+          <h3>Сласти в дом</h3>
+          <p class="who">Зоя, домашняя кондитерская с 2020 года: бисквитные и муссовые торты, капкейки, зефир, Петербург, Коломяги</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог десертов с ценами, плюсик добавляет позицию в заявку</li>
+            <li>Начинки в разрезе: кусочек торта на тарелке</li>
+            <li>Калькулятор веса торта по количеству гостей</li>
+            <li>Конструктор коробки зефира: гость сам раскладывает вкусы</li>
+            <li>Заявки в сообщения ВКонтакте, WhatsApp и MAX, два домена, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://slastyvdom.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_47" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#D9D4CA">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>newkitchenspb.ru</span></div><img src="img/kuhni-desk.webp" alt="Главная страница сайта Новые Кухни" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/kuhni-mob.webp" alt="Сайт Новые Кухни на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>34</b><span class="since">работает с 19 ноября 2026</span></p>
+          <h3>Новые Кухни</h3>
+          <p class="who">Антон, мебельная фабрика в Ленобласти: кухни по размерам, шкафы, прихожие и детские под ключ</p>
+          <p class="was"><b>Было:</b> проекты, цены и фото в группе ВКонтакте.</p>
+          <ul class="did">
+            <li>Калькулятор кухни: форма, размеры, цена и платёж в рассрочку</li>
+            <li>Каталог готовых проектов с ценами от 72 000 ₽ и кнопкой «Хочу такую»</li>
+            <li>Шкафы, прихожие и детские из альбомов группы</li>
+            <li>Фурнитура и материалы, этапы работы, адрес фабрики, частые вопросы</li>
+            <li>Хостинг клиента, HTTPS, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://newkitchenspb.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_46" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#E3D3E6">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-shcherbinka.ru</span></div><img src="img/shcherbinka-desk.webp" alt="Главная страница сайта Торты от Елены" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/shcherbinka-mob.webp" alt="Сайт Торты от Елены на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>35</b><span class="since">работает с 18 ноября 2026</span></p>
+          <h3>Торты от Елены</h3>
+          <p class="who">Елена, домашний кондитер: бисквитные и муссовые торты без мастики, бенто, пряники и мармеладные букеты, Щербинка и Остафьево</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте и мессенджеры, своего сайта не было.</p>
+          <ul class="did">
+            <li>Понятный прайс: торты, бенто, капкейки, пряники и букеты</li>
+            <li>Начинки с составом и расчётом цены по весу</li>
+            <li>Отдельный раздел свадебных тортов</li>
+            <li>Каталог работ, доставка и самовывоз, отзывы</li>
+            <li>Форма заявки и кнопка WhatsApp, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://torty-shcherbinka.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_45" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#EBD3BE">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>vkusbuket-koltushi.ru</span></div><img src="img/vkusbuket-desk.webp" alt="Главная страница сайта ВкусБукет" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/vkusbuket-mob.webp" alt="Сайт ВкусБукет на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>36</b><span class="since">работает с 17 ноября 2026</span></p>
+          <h3>ВкусБукет</h3>
+          <p class="who">Екатерина, вкусные букеты с 2022 года: из орехов и сухофруктов, клубника в шоколаде, корзины и боксы, Колтуши</p>
+          <p class="was"><b>Было:</b> заказы только через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог букетов с ценами из прайса</li>
+            <li>Сантиметровая лента: букет в масштабе рядом с листом А4 и цена</li>
+            <li>Подбор подарка под повод: учителю, маме, любимому, коллегам</li>
+            <li>Новогодний раздел, состав букетов, частые вопросы</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://vkusbuket-koltushi.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_44" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#FADDE6">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>shokolove36.ru</span></div><img src="img/shokolove-desk.webp" alt="Главная страница сайта Shokolove_36" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/shokolove-mob.webp" alt="Сайт Shokolove_36 на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>37</b><span class="since">работает с 29 ноября 2026</span></p>
+          <h3>Shokolove_36</h3>
+          <p class="who">Таня, детские и свадебные торты: ламбеты, торты с фигурками и цветами, бенто и трайфлы, Воронеж</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Витрина из 72 тортов с фильтром по поводу, у каждого ракурсы, начинка и вес</li>
+            <li>Калькулятор «Сколько стоит такой торт»: начинка, вес и цена сразу</li>
+            <li>Двадцать начинок с разрезом, составом и ценой за килограмм</li>
+            <li>Десерты и подарки, отзывы из группы, доставка, самовывоз и частые вопросы</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://shokolove36.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_42" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#FBE3E6">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-saburovo.ru</span></div><img src="img/saburovo-desk.webp" alt="Главная страница сайта Торты на заказ" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/saburovo-mob.webp" alt="Сайт Торты на заказ на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>38</b><span class="since">работает с 26 ноября 2026</span></p>
+          <h3>Торты на заказ</h3>
+          <p class="who">Валентина, торты и капкейки на заказ: ягоды, шоколадные подтёки, макаронс, Москва, Москворечье-Сабурово</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог тортов и капкейков с ценами, шесть начинок с описанием</li>
+            <li>Калькулятор «Сколько торта нужно»: кусочки, вес и цена по числу гостей</li>
+            <li>Доставка по Москве и самовывоз, частые вопросы, работы из группы</li>
+            <li>Режим мастера: Валентина сама меняет цены, тексты и фото</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://torty-saburovo.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_41" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#D6E3F1">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>konfetolia.ru</span></div><img src="img/konfetolia-desk.webp" alt="Главная страница сайта Конфетолия" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/konfetolia-mob.webp" alt="Сайт Конфетолия на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>39</b><span class="since">работает с 25 ноября 2026</span></p>
+          <h3>Конфетолия</h3>
+          <p class="who">Ольга, шоколатье: корпусные десерты в бельгийском шоколаде, Киндер Буэно оверсайз и «Картошечка», Кудрово</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Корпусные десерты с фото и описанием вкусов, отметки «в наличии» и «под заказ»</li>
+            <li>Конструктор набора: коробка на 4, 6 или 9 десертов, цена считается сразу</li>
+            <li>Корзина: весь заказ уходит одной заявкой, самовывоз с картой и доставка Яндекс курьером</li>
+            <li>Режим мастера: Ольга сама отмечает, каких вкусов нет в наличии</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://konfetolia.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_39" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F3D6E2">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-yasenevo.ru</span></div><img src="img/domik-desk.webp" alt="Главная страница сайта Сладкий домик" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/domik-mob.webp" alt="Сайт Сладкий домик на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>40</b><span class="since">работает с 25 ноября 2026</span></p>
+          <h3>Сладкий домик</h3>
+          <p class="who">Оксана, кондитер-декоратор: торты, 3D торты, бенто и капкейки, Москва, Ясенево</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>Форматы и цены: торт, 3D, бенто и пирожные, от чего считается цена</li>
+            <li>Начинки в разрезе по видам десертов и портфолио работ с фильтрами по поводам</li>
+            <li>Рассказ об Оксане, её диплом, отзывы покупателей и частые вопросы</li>
+            <li>Режим мастера: Оксана сама меняет тексты, цены, форматы и отзывы</li>
+            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://torty-yasenevo.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_38" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F6DCE3">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-lomonosov.ru</span></div><img src="img/lomonosov-desk.webp" alt="Главная страница сайта Торты на заказ в Ломоносове" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/lomonosov-mob.webp" alt="Сайт Торты на заказ в Ломоносове на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>41</b><span class="since">работает с 14 ноября 2026</span></p>
+          <h3>Торты на заказ в Ломоносове</h3>
+          <p class="who">Анна, сертифицированный кондитер: торты с индивидуальным дизайном, бенто, капкейки, Ломоносов</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с 600 подписчиками и оценкой 5,0, своего сайта не было.</p>
+          <ul class="did">
+            <li>Нежный розовый дизайн, на первом экране её двухъярусный торт</li>
+            <li>Галерея только из её работ, фото Анна выбрала сама</li>
+            <li>Начинки и цены за килограмм, вкус в один клик попадает в заявку</li>
+            <li>Расчёт на гостей: ползунок, начинка, вес и цена сразу</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен и Яндекс Метрика</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://torty-lomonosov.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_30" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F4E3DC">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-yanino.ru</span></div><img src="img/yanino-desk.webp" alt="Главная страница сайта Торты Янино-1" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/yanino-mob.webp" alt="Сайт Торты Янино-1 на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>42</b><span class="since">работает с 14 ноября 2026</span></p>
+          <h3>Торты Янино-1</h3>
+          <p class="who">Лариса, торты на заказ 6 лет, бронзовый призёр международного конкурса</p>
+          <p class="was"><b>Было:</b> заказы через ВКонтакте, Telegram и Авито, своего сайта не было.</p>
+          <ul class="did">
+            <li>Меню с ценами: торты по весу, капкейки, трайфлы, рулеты и пряники</li>
+            <li>Расчёт на гостей: ползунок показывает вес торта и примерную цену</li>
+            <li>12 начинок в разрезе с составом и галерея её работ</li>
+            <li>Режим мастера: Лариса сама меняет цены и товары</li>
+            <li>Кнопки ВКонтакте, Telegram и WhatsApp, свой домен и Яндекс Метрика</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://torty-yanino.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_22" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#F6DDE0">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>margo-sladosti.ru</span></div><img src="img/margo-desk.webp" alt="Главная страница сайта Марго и сладости" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/margo-mob.webp" alt="Сайт Марго и сладости на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>43</b><span class="since">работает с 13 ноября 2026</span></p>
+          <h3>Марго и сладости</h3>
+          <p class="who">Маргарита, торты на заказ с 2013 года, Колпино</p>
+          <p class="was"><b>Было:</b> группа ВКонтакте с 1,8 тыс. подписчиков и больше 3 300 фото работ, но заказы только через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>Каталог с ценами: торт 2 300 ₽ за кг, ярусный 2 500 ₽, бенто, капкейки, сладкие подарки и фотопечать</li>
+            <li>Галерея работ с фильтрами: детские, свадебные, юбилейные, бенто, капкейки, подарки</li>
+            <li>Калькулятор веса: ползунок по числу гостей показывает вес, ярусы и примерную цену</li>
+            <li>20 начинок с описаниями и отдельно начинки для бенто и капкейков</li>
+            <li>Заявки сразу в сообщения ВКонтакте, кнопки MAX и WhatsApp, свой домен и Яндекс Метрика</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://margo-sladosti.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_17" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#E8E4FA">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>mikkitopt.ru</span></div><img src="img/mikkitopt-desk.webp" alt="Главная страница сайта Mikkitopt" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/mikkitopt-mob.webp" alt="Сайт Mikkitopt на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>44</b><span class="since">работает с 7 ноября 2026</span></p>
+          <h3>Mikkitopt</h3>
+          <p class="who">Катерина, торты, бенто и съедобные букеты, Невский район</p>
+          <p class="was"><b>Было:</b> заказы шли через маркетплейс Flowwow с его комиссией и через сообщения, своего сайта не было.</p>
+          <ul class="did">
+            <li>61 торт по разделам и цены сразу на виду</li>
+            <li>Бенто с вашей надписью: цвет, декор и текст видно сразу</li>
+            <li>38 съедобных букетов в 5 разделах, у каждого состав и размер</li>
+            <li>Конструктор разреза: корж, одна из 13 начинок и крем</li>
+            <li>Заявки во ВКонтакте, кнопки звонка и MAX, Яндекс Метрика и карточка в Яндекс Картах</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://mikkitopt.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_7" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="stage rv" style="--tint:#D9F0EF">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>vremya-s-polzoy.ru</span></div><img src="img/vremya-desk.webp" alt="Главная страница сайта Время с пользой" width="1280" height="800" loading="lazy" decoding="async"></div>
+          <div class="ph"><img src="img/vremya-mob.webp" alt="Сайт Время с пользой на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="rv">
+          <p class="num"><b>45</b><span class="since">работает с 31 октября 2026</span></p>
+          <h3>Время с пользой</h3>
+          <p class="who">Анастасия Васильева, торты и десерты на заказ, Невский район</p>
+          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
+          <ul class="did">
+            <li>54 работы в 6 разделах с ценами: детские, мужские, женские, 3D, бенто, десерты</li>
+            <li>15 начинок с фото в разрезе и составом</li>
+            <li>Калькулятор веса торта на число гостей с учётом доставки</li>
+            <li>Заявки сразу в личные сообщения ВКонтакте</li>
+            <li>Свой домен, Яндекс Вебмастер и Метрика</li>
+          </ul>
+          <div class="case-acts"><a class="btn btn-ink" href="https://vremya-s-polzoy.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_2" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
+        </div>
+      </article>
+
     </div>
   </div>
-</section>
-
-<nav class="w industries" aria-label="Примеры по направлениям"><a href="/shary/">Шары и фотозоны</a><a href="/kuhni/">Кухни и мебель</a><a href="/cvety/">Цветы и букеты</a></nav>
-<section aria-label="Сайты клиентов, которые уже работают">
+<button class="btn btn-ghost all-cases" type="button" aria-expanded="false">Показать ещё 42 проекта</button></section><section aria-label="Сайты клиентов, которые уже работают">
   <div class="w">
     <div class="board rv">
-      <div class="board-h"><span>Сайты клиентов</span><span><span class="dot"></span>42 из 42 работают</span></div>
-      <a class="row" href="https://tortivanova38.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>tortivanova38.ru</span><span class="info"><b>Анна Иванова</b><span>торты, бенто и донат-кейки, Иркутск</span></span><span class="since">с 20 декабря</span><svg class="ic go"><use href="#i-out"/></svg></a>
+      <div class="board-h"><span>Сайты клиентов</span><span><span class="dot"></span>45 проектов</span></div>
+      <a class="row" href="https://100sharov-smolensk.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>100sharov-smolensk.ru</span><span class="info"><b>100 шаров</b><span>Воздушные шары и оформление праздников, Смоленск</span></span><span class="since">с 24 декабря</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a class="row" href="https://shary18.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>shary18.ru</span><span class="info"><b>Праздник Проказник</b><span>Гелиевые шары и декор для зала, Ижевск</span></span><span class="since">с 21 декабря</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a class="row" href="https://marinolka.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>marinolka.ru</span><span class="info"><b>Маринольки</b><span>Имбирные пряники Ольги Яковлевой, Самара</span></span><span class="since">с 21 декабря</span><svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a>
+<a class="row" href="https://tortivanova38.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>tortivanova38.ru</span><span class="info"><b>Анна Иванова</b><span>торты, бенто и донат-кейки, Иркутск</span></span><span class="since">с 20 декабря</span><svg class="ic go"><use href="#i-out"/></svg></a>
       <a class="row" href="https://tesamyekonfety.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>tesamyekonfety.ru</span><span class="info"><b>ТеСамыеКонфеты</b><span>шоколадные конфеты ручной работы, Тверь</span></span><span class="since">с 19 декабря</span><svg class="ic go"><use href="#i-out"/></svg></a>
       <a class="row" href="https://tortystupino.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>tortystupino.ru</span><span class="info"><b>Торты Наташи</b><span>домашние торты и бенто, Ступино</span></span><span class="since">с 19 декабря</span><svg class="ic go"><use href="#i-out"/></svg></a>
       <a class="row" href="https://sladkaya-elli.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>sladkaya-elli.ru</span><span class="info"><b>Сладкая Элли</b><span>зефирные букеты, торты и козули, Архангельск</span></span><span class="since">с 19 декабря</span><svg class="ic go"><use href="#i-out"/></svg></a>
@@ -129,887 +1023,16 @@
       <a class="row" href="https://mikkitopt.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>mikkitopt.ru</span><span class="info"><b>Mikkitopt</b><span>торты и съедобные букеты, Невский район</span></span><span class="since">с 7 ноября</span><svg class="ic go"><use href="#i-out"/></svg></a>
       <a class="row" href="https://anyutiny-deserty.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>anyutiny-deserty.ru</span><span class="info"><b>Анютины десерты</b><span>торты и десерты, проспект Непокорённых</span></span><span class="since">со 2 ноября</span><svg class="ic go"><use href="#i-out"/></svg></a>
       <a class="row" href="https://vremya-s-polzoy.ru/" target="_blank" rel="noopener"><span class="dom"><span class="dot"></span>vremya-s-polzoy.ru</span><span class="info"><b>Время с пользой</b><span>торты на заказ, Невский район</span></span><span class="since">с 31 октября</span><svg class="ic go"><use href="#i-out"/></svg></a>
-      <button class="board-more" type="button" aria-expanded="false">Показать все сайты (42)<svg class="ic"><use href="#i-down"/></svg></button>
+      <button class="board-more" type="button" aria-expanded="false">Показать все сайты (45)<svg class="ic"><use href="#i-down"/></svg></button>
     </div>
   </div>
-</section>
-
-<section class="sec" id="works">
-  <div class="w">
-    <div class="sec-head rv">
-      <p class="eyebrow">Работы</p>
-      <h2>Что было и что сделал для каждого клиента</h2>
-      <p class="sub">Все сайты работают на собственных доменах клиентов. Их можно открыть, посмотреть с телефона и даже заказать торт, букет или домашнюю выпечку.</p>
-    </div>
-    <div class="cases">
-
-      <article class="case">
-        <div class="stage rv" style="--tint:#FAD3D4">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortyvladimir.ru</span></div><img src="img/vladimir-desk.webp" alt="Главная страница сайта Торты во Владимире" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/vladimir-mob.webp" alt="Сайт Торты во Владимире на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>1</b><span class="since">работает с 10 декабря 2026</span></p>
-          <h3>Торты во Владимире</h3>
-          <p class="who">Ольга с семьёй печёт торты с 2015 года: свадебные, детские и торты-сюрпризы, Владимир</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте на 2,7 тыс. подписчиков, своего сайта не было.</p>
-          <ul class="did">
-            <li>Галерея тортов из группы с фильтрами по поводу</li>
-            <li>Шесть любимых начинок: клик по начинке попадает в заявку</li>
-            <li>Калькулятор: гости, повод, вес, ярусы и цена без оформления</li>
-            <li>Цены на торты, капкейки и кейк-попсы, бесплатная доставка по городу</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Отличная работа. Сайт работает. Благодарим.</p><footer>Ольга, <a href="https://vk.ru/wall-242798044_58?reply=61" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://tortyvladimir.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_58" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F7D774">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>pryanikesh.ru</span></div><img src="img/pryanik-desk.webp" alt="Главная страница сайта Пряник_ешь" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/pryanik-mob.webp" alt="Сайт Пряник_ешь на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>2</b><span class="since">работает с 16 ноября 2026</span></p>
-          <h3>Пряник_ешь</h3>
-          <p class="who">Марианна, имбирные пряники ручной работы: новогодние наборы и пряники с логотипом для компаний, Петербург</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте и Авито, своего сайта не было.</p>
-          <ul class="did">
-            <li>Выбор повода и витрина с кнопкой «В заказ»: список пряников уходит одной заявкой</li>
-            <li>Блок для компаний: логотип на прянике, тираж и примерная цена</li>
-            <li>Работы прошлых сезонов с кнопкой «Хочу такой»</li>
-            <li>Рассказ о мастерской, отзывы, самовывоз и доставка</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Благодарю за отличную работу. Сайт мне очень нравится. Всё очень быстро и качественно. С Вами приятно работать.</p><footer>Марианна, <a href="https://vk.ru/wall-242798044_43?reply=54" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://pryanikesh.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_43" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F4C9C4">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>shokodar.ru</span></div><img src="img/shokodar-desk.webp" alt="Главная страница сайта ШокоДар" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/shokodar-mob.webp" alt="Сайт ШокоДар на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>3</b><span class="since">работает с 4 декабря 2026</span></p>
-          <h3>ШокоДар</h3>
-          <p class="who">Юлия, 11 лет собирает букеты и торты из конфет, мужские и ореховые подарки, клубнику в шоколаде, Мытищи</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте.</p>
-          <ul class="did">
-            <li>Подбор подарка: гость разворачивает три конфеты, выбирает, кому и на какую сумму</li>
-            <li>Каталог на 179 работ с ценами и кнопкой «+» в заявку</li>
-            <li>Блок «Что внутри цветка» и подарки по профессиям</li>
-            <li>Новогодний раздел, отзывы, советы по хранению</li>
-            <li>Вход для мастера, заявки в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Сайт очень понравился. Сама с интересом игралась с кнопочками и открывала конфетки. Благодарю. Не запланированно получила прекрасный сайт.</p><footer>Юлия, <a href="https://vk.ru/wall-242798044_50?reply=53" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://shokodar.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_50" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EBD3E8">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladost-v-radost-spb.ru</span></div><img src="img/sladost-desk.webp" alt="Главная страница сайта Сладость в Радость" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/sladost-mob.webp" alt="Сайт Сладость в Радость на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>4</b><span class="since">работает с 21 ноября 2026</span></p>
-          <h3>Сладость в Радость</h3>
-          <p class="who">Ирина, пряничный мастер: расписные пряники, наборы, шкатулки и мастер-классы, Петербург</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с витриной, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог из витрины ВКонтакте: 55 пряников и наборов с ценами, разделы по праздникам</li>
-            <li>Расчёт наборов для класса и коллег: формат, повод и количество, сумма сразу в заявку</li>
-            <li>Пряничные шкатулки с открывающейся крышкой и рисовалка: можно расписать пряник глазурью прямо на сайте</li>
-            <li>Режим мастера: Ирина сама меняет тексты, цены, фото и пряники в каталоге</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий, спасибо большое. Это мой первый опыт. Мне очень всё нравится. Сделано всё очень быстро и с приемлемой оплатой.</p><footer>Ирина, <a href="https://vk.ru/wall-242798044_36?reply=37" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://sladost-v-radost-spb.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_36" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F9D9E5">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>malinka-zefir.ru</span></div><img src="img/malinka-desk.webp" alt="Главная страница сайта Малинка" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/malinka-mob.webp" alt="Сайт Малинка на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>5</b><span class="since">работает с 15 ноября 2026</span></p>
-          <h3>Малинка</h3>
-          <p class="who">Оксана, фудфлорист: зефирные букеты на своих ягодах, коробочки и шоколадные наборы, Петербург</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с работами, своего сайта не было.</p>
-          <ul class="did">
-            <li>Первый экран в стиле её группы: эмблема с малиной и фото Оксаны с букетом</li>
-            <li>Каталог из 134 работ с ценами и подборками «маме», «любимой», «коллегам»</li>
-            <li>Конструктор букета: форма, размер, цветы, вкусы и начинка сразу в заявку</li>
-            <li>Режим мастера: Оксана сама меняет тексты, цены и фото, а новые посты из группы ВК сами появляются на сайте</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика. От макета до запуска за один день</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Спасибо большое за Ваш труд. Всё чётко, быстро, красиво. Леонтий, молодец! Очень порядочный! Всем рекомендую!!! Сайт сделан быстро Благодарю!!!</p><footer>Оксана, <a href="https://vk.ru/wall-242798044_33?reply=34" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://malinka-zefir.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_33" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EFE1DA">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>vashkonditer.ru</span></div><img src="img/konditer-desk.webp" alt="Главная страница сайта Ваш кондитер" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/konditer-mob.webp" alt="Сайт Ваш кондитер на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>6</b><span class="since">работает с 15 ноября 2026</span></p>
-          <h3>Ваш кондитер</h3>
-          <p class="who">Ольга, домашние торты, бенто, капкейки и зефир, Разбегаево</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте, заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>Минималистичный дизайн в бежево-розовых тонах, как хотела Ольга</li>
-            <li>Начинки с фото в разрезе, составом и ценой за килограмм</li>
-            <li>Расчёт торта: начинка, вес и оформление, примерная цена сразу уходит в заявку</li>
-            <li>Галерея из 50 работ с фильтрами и новогодняя витрина с зефирной ёлочкой</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопки MAX и WhatsApp, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Огромное спасибо Вам за работу, я в восторге! Все, кто увидел сайт, тоже заценили</p><footer>Ольга, <a href="https://vk.ru/wall-242798044_29?reply=31" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://vashkonditer.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_29" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EADDE3">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladkaya-mechta-spb.ru</span></div><img src="img/mechta-desk.webp" alt="Главная страница сайта Сладкая Мечта" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/mechta-mob.webp" alt="Сайт Сладкая Мечта на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>7</b><span class="since">работает с 14 ноября 2026</span></p>
-          <h3>Сладкая Мечта</h3>
-          <p class="who">Наталья Мальцева, кондитер-декоратор 5 разряда: 3D и арт-торты, бенто, ПП и веган десерты</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с 1 100 подписчиками и больше 300 работ в каталоге, но своего сайта не было.</p>
-          <ul class="did">
-            <li>Сайт в стиле галереи: торты в золотых рамах, работы разбиты на залы по поводам</li>
-            <li>Игра «Это торт?»: угадайте, где торт, а где настоящая вещь</li>
-            <li>Калькулятор: начинка, покрытие и вес, примерная цена сразу уходит в заявку</li>
-            <li>Новогодняя витрина и режим мастера: Наталья сама меняет работы и цены</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий, спасибо большое!</p><footer>Наталья, <a href="https://vk.ru/wall-242798044_24?reply=25" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://sladkaya-mechta-spb.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_24" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F6E1C4">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>lutiki-bukety.ru</span></div><img src="img/lutiki-desk.webp" alt="Главная страница сайта Лютики" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/lutiki-mob.webp" alt="Сайт Лютики на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>8</b><span class="since">работает с 14 ноября 2026</span></p>
-          <h3>Лютики</h3>
-          <p class="who">Евгения, съедобные букеты из колбас и сыров, раков, ягод и сладостей, Горелово</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с магазином, заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>На первом экране сама Евгения со своим букетом</li>
-            <li>Каталог из 61 работы с ценами, фильтрами по составу и форматам</li>
-            <li>Подбор подарка за четыре вопроса: кому, повод, что любит, бюджет</li>
-            <li>Режим мастера: Евгения сама добавляет букеты, фото, размеры и цены</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий, огромное вам спасибо за прекрасно сделанный сайт!</p><footer>Евгения, <a href="https://vk.ru/wall-242798044_23?reply=28" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://lutiki-bukety.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_23" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#E3E9D6">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>golubchenko-desserts.ru</span></div><img src="img/golub-desk.webp" alt="Главная страница сайта Десерты на любой вкус" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/golub-mob.webp" alt="Сайт Десерты на любой вкус на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>9</b><span class="since">работает с 13 ноября 2026</span></p>
-          <h3>Десерты на любой вкус</h3>
-          <p class="who">Елена Голубченко, бисквитные торты с сахарными цветами и пирожные-обманки, Всеволожск</p>
-          <p class="was"><b>Было:</b> магазин ВКонтакте с рейтингом 5,0, 35 товаров и больше 60 клипов, но своего сайта не было.</p>
-          <ul class="did">
-            <li>Сайт в стиле выставки: десерты в рамах, каталог из шести залов</li>
-            <li>Расчёт торта на гостей: кусочек, начинка и декор, сразу вес и цена</li>
-            <li>Зал обманок: пирожное разрезается прямо на сайте</li>
-            <li>Сайт сам подтягивает новые клипы и записи из группы</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопка WhatsApp, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий - профессионал! Оперативно, спокойно с креативом сделал для меня сайт, которого мне так не хватало! Обязательно буду рекомендовать этого специалиста! Успеха во всех начинаниях, Леонтий!</p><footer>Елена, <a href="https://vk.ru/wall-242798044_19?reply=20" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://golubchenko-desserts.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_19" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F3E4CF">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>dom-vypechka.ru</span></div><img src="img/vypechka-desk.webp" alt="Главная страница сайта Домашняя выпечка, просто и со вкусом" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/vypechka-mob.webp" alt="Сайт Домашняя выпечка, просто и со вкусом на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>10</b><span class="since">работает с 13 ноября 2026</span></p>
-          <h3>Просто и со вкусом</h3>
-          <p class="who">Кристина, домашняя выпечка: шарлотка, чизкейки, пирожки, хачапури, лазанья</p>
-          <p class="was"><b>Было:</b> молодая группа ВКонтакте на 35 подписчиков, заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>Дизайн в стиле кухонной тетради в клетку: записи от руки, наклейка с её словами, цены обведены ручкой</li>
-            <li>Меню из 18 позиций с ценами и фильтрами: к чаю, чизкейки и торты, сытное</li>
-            <li>Позиции складываются в записку, сумма считается сама, заявка уходит одной кнопкой</li>
-            <li>Тест «Какой вы пирог» и раздел «Что я пекла для своих»: 22 фото из группы, можно попросить повторить</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Благодарю за проделанную работу! Мне все понравилось сразу, не пожалела, что сделали такой классный сайт! Леонтий четко и грамотно ответил на мои вопросы, и в принципе понял концепцию сайта и то, что я делаю. Всем советую специалиста Леонтия</p><footer>Кристина, <a href="https://vk.ru/wall-242798044_18?reply=35" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://dom-vypechka.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_18" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#DCEAE2">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>dari-ne-cvety.ru</span></div><img src="img/dari-desk.webp" alt="Главная страница сайта Дари не цветы" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/dari-mob.webp" alt="Сайт Дари не цветы на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>11</b><span class="since">работает с 10 ноября 2026</span></p>
-          <h3>Дари не цветы</h3>
-          <p class="who">Дарья, съедобные букеты, корзины и подарочные наборы, Красногвардейский район</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с 676 работами и рейтингом 5,0, больше 70 отзывов на Авито, но заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>Подбор по бюджету: ползунок суммы и фильтры по вкусу, поводу и упаковке над 123 работами с ценами</li>
-            <li>Калькулятор новогодних подарков для коллективов: скидка за ранний заказ и за количество считается сразу</li>
-            <li>Раздел про упаковку: букет, корзина, коробка, ящик, сердце</li>
-            <li>Отзывы из переписки и лента отзывов с Авито</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопки WhatsApp и MAX, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Леонтий молодец! Очень оперативно создал сайт, учел все пожелания, внес все коррективы, всегда на связи. Все понятно и оперативно! Итог работы отличный, я довольна. Рекомендую</p><footer>Дарья, <a href="https://vk.ru/wall-242798044_14?reply=15" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://dari-ne-cvety.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_14" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F5E0EB">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>marianna-torty.ru</span></div><img src="img/marianna-desk.webp" alt="Главная страница сайта Торты Марианны" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/marianna-mob.webp" alt="Сайт Торты Марианны на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>12</b><span class="since">работает с 8 ноября 2026</span></p>
-          <h3>Торты Марианны</h3>
-          <p class="who">Марианна, торты, пряники и шоколад на заказ, бульвар Новаторов</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте, заказы только через сообщения, своего сайта не было. Макет, правки и запуск уложились в один день.</p>
-          <ul class="did">
-            <li>57 тортов по разделам, цена от 2 500 ₽ за кг видна сразу</li>
-            <li>25 начинок в разрезе: настоящее фото и схема слоёв у каждой</li>
-            <li>Корпусные десерты, бенто, закусочные торты и новогодняя витрина</li>
-            <li>Калькулятор торта: вес и начинка, расчёт уходит в заявку</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Мне все очень понравилось. Все объясняет очень понятно. Все время на связи. Спасибо большое! Буду рекомендовать!</p><footer>Марианна, <a href="https://vk.ru/wall-242798044_9?reply=10" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://marianna-torty.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_9" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EFE7D8">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortishki-irishki.ru</span></div><img src="img/irishka-desk.webp" alt="Главная страница сайта Тортишки от Иришки" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/irishka-mob.webp" alt="Сайт Тортишки от Иришки на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>13</b><span class="since">работает с 8 ноября 2026</span></p>
-          <h3>Тортишки от Иришки</h3>
-          <p class="who">Ирина Брико, свадебные и праздничные торты, Осиновая Роща</p>
-          <p class="was"><b>Было:</b> 1,7 тыс. подписчиков и рейтинг 5,0 по 18 отзывам ВКонтакте, но заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>Конструктор свадебного торта: гости, ярусы, покрытие и декор, торт рисуется на экране и сразу считается цена</li>
-            <li>66 работ по разделам: свадьбы, взрослым, детям, бенто, капкейки</li>
-            <li>22 начинки с фильтрами: ягодные, шоколадные, без сахара и глютена</li>
-            <li>Понятный прайс, отзывы из группы, самовывоз на карте</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен и Яндекс Метрика</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Все сделал быстро, понятно объяснил и все время был на связи, приятно было работать. Буду рекомендовать знакомым</p><footer>Ирина, <a href="https://vk.ru/wall-242798044_8?reply=12" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://tortishki-irishki.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_8" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F3E1E5">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladkiy-akcent.ru</span></div><img src="img/sladkiy-desk.webp" alt="Главная страница сайта Сладкий акцент" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/sladkiy-mob.webp" alt="Сайт Сладкий акцент на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>14</b><span class="since">работает с 7 ноября 2026</span></p>
-          <h3>Сладкий акцент</h3>
-          <p class="who">Оксана Башилова, торты и десерты на заказ у метро Звёздная</p>
-          <p class="was"><b>Было:</b> 763 подписчика в группе ВКонтакте, заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>46 работ по разделам: торты, мини-торты, бенто</li>
-            <li>17 начинок с фото в разрезе и 9 видов десертов с ценами</li>
-            <li>Конструктор заказа: формат, вес и начинка, сайт сразу считает сумму и порции</li>
-            <li>Доставка и самовывоз на карте, заявки сразу в сообщения ВКонтакте</li>
-            <li>Свой домен, Яндекс Метрика с подсчётом заявок и звонков</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Спасибо большое за такую оперативную работу! Очень рада, что теперь у меня есть сайт</p><footer>Оксана, <a href="https://vk.ru/wall-242798044_5?reply=6" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://sladkiy-akcent.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_5" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F4E5F0">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>anyutiny-deserty.ru</span></div><img src="img/anyuta-desk.webp" alt="Главная страница сайта Анютины десерты" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/anyuta-mob.webp" alt="Сайт Анютины десерты на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>15</b><span class="since">работает со 2 ноября 2026</span></p>
-          <h3>Анютины десерты</h3>
-          <p class="who">Анна, торты, бенто и зефир на заказ у проспекта Непокорённых</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было. От макета до запуска прошло два дня.</p>
-          <ul class="did">
-            <li>Цены на 16 десертов: бенто, капкейки, зефир, эклеры, пряники</li>
-            <li>56 работ в 8 разделах: для неё, для него, детские, праздники</li>
-            <li>Конструктор вкуса: бисквит, начинка и шапочка на выбор</li>
-            <li>Калькулятор веса торта на число гостей</li>
-            <li>Заявки сразу в личные сообщения ВКонтакте, свой домен</li>
-          </ul>
-          <blockquote class="rev"><svg><use href="#i-quote"/></svg><p>Спасибо огромное! Быстро и чётко все объяснили, сделали макет бесплатно и полностью внесли все поправки, которые я хотела. Прекрасная работа, всем советую</p><footer>Анюта Тарасова, <a href="https://vk.ru/wall-242798044_3?reply=27" target="_blank" rel="noopener">отзыв во ВКонтакте</a></footer></blockquote>
-          <div class="case-acts"><a class="btn btn-ink" href="https://anyutiny-deserty.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_3" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F9D6DC">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortivanova38.ru</span></div><img src="img/ivanova-desk.webp" alt="Главная страница сайта Анна Иванова" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/ivanova-mob.webp" alt="Сайт Анна Иванова на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>16</b><span class="since">работает с 20 декабря 2026</span></p>
-          <h3>Анна Иванова</h3>
-          <p class="who">Анна, домашний кондитер: торты, бенто, донат-кейки и ПП-десерты, Иркутск</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с фото тортов, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог с фильтрами: торты, бенто, донат-кейки, ПП-десерты, к чаю</li>
-            <li>Корзина «Мой заказ»: в одну заявку можно собрать несколько десертов</li>
-            <li>Разрезы донат-кейков по вкусам, рассказ о себе и отзывы</li>
-            <li>Режим мастера: Анна сама меняет каталог и цены</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://tortivanova38.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_66" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#E9D9CB">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tesamyekonfety.ru</span></div><img src="img/konfety-desk.webp" alt="Главная страница сайта ТеСамыеКонфеты" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/konfety-mob.webp" alt="Сайт ТеСамыеКонфеты на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>17</b><span class="since">работает с 19 декабря 2026</span></p>
-          <h3>ТеСамыеКонфеты</h3>
-          <p class="who">Алексей, шоколадные конфеты ручной работы на бельгийском шоколаде, Тверь</p>
-          <p class="was"><b>Было:</b> прайс картинками и фото в группе ВКонтакте.</p>
-          <ul class="did">
-            <li>Прайс на 14 разделов с фото, новинками и PDF для скачивания</li>
-            <li>Таблица всех цен: коробки на 4, 9, 16 и 25 конфет</li>
-            <li>Галерея по альбомам, состав шоколада и все начинки</li>
-            <li>Сезонные темы оформления, режим мастера: цены, фото и фон он меняет сам</li>
-            <li>Заказ приходит во ВКонтакте, вопрос на почту, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://tesamyekonfety.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_65" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F6D9CF">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>tortystupino.ru</span></div><img src="img/stupino-desk.webp" alt="Главная страница сайта Торты Наташи" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/stupino-mob.webp" alt="Сайт Торты Наташи на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>18</b><span class="since">работает с 19 декабря 2026</span></p>
-          <h3>Торты Наташи</h3>
-          <p class="who">Наталья, кондитер 5 разряда: домашние торты, бенто и меренговые рулеты, Ступино</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте и переписка, своего сайта не было.</p>
-          <ul class="did">
-            <li>Конструктор торта: формат, вес, начинка, декор и чек с доставкой</li>
-            <li>Форматы и цены, 11 начинок, работы, диплом и сертификаты</li>
-            <li>Отсчёт до Нового года и подписка на акции и свободные даты</li>
-            <li>Режим мастера: Наталья сама меняет цены и тексты</li>
-            <li>Заявки в бот MAX с напоминаниями клиентам, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://tortystupino.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_64" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EDE3D0">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>sladkaya-elli.ru</span></div><img src="img/elli-desk.webp" alt="Главная страница сайта Сладкая Элли" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/elli-mob.webp" alt="Сайт Сладкая Элли на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>19</b><span class="since">работает с 19 декабря 2026</span></p>
-          <h3>Сладкая Элли</h3>
-          <p class="who">Элеонора, зефирные букеты и коробочки, торты и северные козули, Архангельск</p>
-          <p class="was"><b>Было:</b> витрина и посты в группе ВКонтакте.</p>
-          <ul class="did">
-            <li>Каталог на 32 позиции с ценами: отмеченное попадает в заявку</li>
-            <li>Новогодние подарки и подборки «Кому дарят чаще всего»</li>
-            <li>Калькуляторы козуль и торта на гостей, истории-кружочки как во ВКонтакте</li>
-            <li>Режим мастера: Элеонора сама меняет цены, фото и истории</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://sladkaya-elli.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_63" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F8D5DF">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>polkadotcake.ru</span></div><img src="img/polkadot-desk.webp" alt="Главная страница сайта PolkaDot" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/polkadot-mob.webp" alt="Сайт PolkaDot на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>20</b><span class="since">работает с 19 декабря 2026</span></p>
-          <h3>PolkaDot</h3>
-          <p class="who">Мария, свадебные, детские торты и бенто с 2018 года, Челябинск</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте на 1,4 тыс. подписчиков, своего сайта не было.</p>
-          <ul class="did">
-            <li>Галерея работ с фильтрами: бенто, детские, свадебные, праздничные</li>
-            <li>11 начинок с ценой и кнопкой «В расчёт»</li>
-            <li>Калькулятор веса торта на гостей и свадебный раздел</li>
-            <li>Отзывы из группы, самовывоз в Парковом и доставка</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://polkadotcake.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_62" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F3D3D6">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>topbuket63.ru</span></div><img src="img/topbuket-desk.webp" alt="Главная страница сайта Топ Букет" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/topbuket-mob.webp" alt="Сайт Топ Букет на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>21</b><span class="since">работает с 15 декабря 2026</span></p>
-          <h3>Топ Букет</h3>
-          <p class="who">Кристина, студия съедобных букетов: клубника в шоколаде, ягодные букеты и корзины, Самара</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с каталогом, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог с фильтрами: наборы из клубники, букеты, фруктовые корзины</li>
-            <li>Первый экран с каруселью букетов, готовность от 30 минут и доставка по Самаре</li>
-            <li>Раздел корпоративных подарков и отзывы из группы</li>
-            <li>Режим мастера: Кристина сама меняет состав и цены</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://topbuket63.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_60" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#DCD3EA">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>natahappycake37.ru</span></div><img src="img/nata-desk.webp" alt="Главная страница сайта Nata Happy Cake" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/nata-mob.webp" alt="Сайт Nata Happy Cake на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>22</b><span class="since">работает с 13 декабря 2026</span></p>
-          <h3>Nata Happy Cake</h3>
-          <p class="who">Наталия, 6 лет печёт торты, бенто и пирожные эскимо, Иваново</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог с ценами от 350 ₽: бенто, торты и десерты</li>
-            <li>Новогодний блок с подборками и портфолио с фильтрами по темам</li>
-            <li>Заявка на торт: начинка, вес, дата и фото декора</li>
-            <li>Режим мастера: Наталия сама меняет цены и тексты</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://natahappycake37.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_59" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EFD9DB">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>джембулочка.рф</span></div><img src="img/jem-desk.webp" alt="Главная страница сайта Джем&amp;Булочка" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/jem-mob.webp" alt="Сайт Джем&amp;Булочка на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>23</b><span class="since">работает с 7 декабря 2026</span></p>
-          <h3>Джем&amp;Булочка</h3>
-          <p class="who">Ирада, кондитер из Серпухова: торты и десерты по поводу и без</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с отзывами 5,0, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог тортов и десертов с ценами из группы</li>
-            <li>Калькулятор «сколько торта нужно»: гости, дети и наглядный вес</li>
-            <li>Меню из 16 начинок с составом и фильтрами</li>
-            <li>Режим мастера: Ирада сама меняет тексты и цены</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://xn--80abiee0aggu2c6b.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_57" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#D3E2EE">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>termobalkon.ru</span></div><img src="img/balkon-desk.webp" alt="Главная страница сайта Балкон мечты" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/balkon-mob.webp" alt="Сайт Балкон мечты на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>24</b><span class="since">работает с 6 декабря 2026</span></p>
-          <h3>Балкон мечты</h3>
-          <p class="who">Дмитрий, 12 лет делает тёплое остекление и отделку балконов, Санкт-Петербург</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с фото объектов, своего сайта не было.</p>
-          <ul class="did">
-            <li>Тепловизор: интерактивная схема, как остекление, утепление и тёплый пол меняют тепло</li>
-            <li>28 смет реальных объектов с фото, адресом и ценой, фильтр по типу работ</li>
-            <li>Калькулятор балкона и блоки про стекло и материалы отделки</li>
-            <li>Режим мастера: Дмитрий сам меняет цены и тексты</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://termobalkon.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_56" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F3D1E4">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>cakesvictoria.ru</span></div><img src="img/victoria-desk.webp" alt="Главная страница сайта Cakes Victoria" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/victoria-mob.webp" alt="Сайт Cakes Victoria на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>25</b><span class="since">работает с 5 декабря 2026</span></p>
-          <h3>Cakes Victoria</h3>
-          <p class="who">Виктория, авторские торты и 3D-фигуры из шоколада, Североморск</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте на 2,7 тыс. подписчиков, своего сайта не было.</p>
-          <ul class="did">
-            <li>Свадебные, детские и 3D-торты с ценами от 2 800 ₽</li>
-            <li>Калькулятор: гости, торт, кусочек, вес, ярусы и цена</li>
-            <li>Меню из 29 начинок с составом и размером</li>
-            <li>Галерея работ из группы с фильтрами по темам</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://cakesvictoria.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_55" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F9DDE5">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>торты-ок.рф</span></div><img src="img/tortyok-desk.webp" alt="Главная страница сайта Торты ОК" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/tortyok-mob.webp" alt="Сайт Торты ОК на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>26</b><span class="since">работает с 5 декабря 2026</span></p>
-          <h3>Торты ОК</h3>
-          <p class="who">Оксана, домашний кондитер: торты, бенто, капкейки, а ещё гастробоксы, брускетты и перепечи, Ижевск</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Переключатель «Сладкое / Закуски»: меню на странице меняется вместе с ним</li>
-            <li>Меню и цены из каталога группы, у каждой позиции фото и состав</li>
-            <li>Прайс на декор и начинки в разрезе с ценой за килограмм</li>
-            <li>Новогодняя предзапись, работы, отзывы и частые вопросы</li>
-            <li>Вход для мастера, заявки в сообщения ВКонтакте, домен на русском, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://xn----ttbkbikc6e.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_52" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EBC7D3">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>katescake.ru</span></div><img src="img/katescake-desk.webp" alt="Главная страница сайта Kate's cake" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/katescake-mob.webp" alt="Сайт Kate's cake на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>27</b><span class="since">работает с 5 декабря 2026</span></p>
-          <h3>Kate's cake</h3>
-          <p class="who">Екатерина, домашняя кондитерская: свадебные торты, торты на праздник, бенто и меренговые рулеты, Омск</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог тортов на праздник, свадебных, бенто и десертов с ценами</li>
-            <li>Вкусовой компас: двигаешь вишенку к своему вкусу и получаешь начинку</li>
-            <li>Отдельный раздел свадебных тортов</li>
-            <li>Работы, рассказ о кондитере, отзывы, самовывоз и доставка</li>
-            <li>Вход для мастера, заявки в ВКонтакте и на почту, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://katescake.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_51" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#FFC8D8">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>лакомое-счастье.рф</span></div><img src="img/lakomoe-desk.webp" alt="Главная страница сайта Лакомое Счастье" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/lakomoe-mob.webp" alt="Сайт Лакомое Счастье на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>28</b><span class="since">работает с 4 декабря 2026</span></p>
-          <h3>Лакомое Счастье</h3>
-          <p class="who">Анастасия, торты и бенто с 2021 года, срочные бенто за 3–4 часа, Саратов и Энгельс</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Витрина тортов и бенто из группы с ценами</li>
-            <li>Конструктор подарка: размер, начинка, лента и надпись, а потом гость развязывает бант</li>
-            <li>Начинки с ценой за килограмм и калькулятор стоимости торта</li>
-            <li>Рассказ о кондитере, отзывы, самовывоз и доставка</li>
-            <li>Вход для мастера, заявки в сообщения ВКонтакте, домен на русском, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://xn----7sbbsc0afkrb9abn1e1d.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_49" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F6D9EC">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>shary-zontik.ru</span></div><img src="img/zontik-desk.webp" alt="Главная страница сайта Зонтик" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/zontik-mob.webp" alt="Сайт Зонтик на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>29</b><span class="since">работает с 1 декабря 2026</span></p>
-          <h3>Зонтик</h3>
-          <p class="who">Марина, студия воздушных шаров с 2014 года: фонтаны с цифрами, коробки-сюрпризы, фотозоны и свой лофт, Всеволожск</p>
-          <p class="was"><b>Было:</b> каталог и заказы в группе ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог: 71 позиция из группы с ценами и составом</li>
-            <li>Конструктор фонтана: шары, цвета, надпись и цифра, цена считается сразу</li>
-            <li>Таблица «Сколько летают шары»</li>
-            <li>Фотозоны, прокат оборудования, магазин, свой лофт, отзывы и доставка</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://shary-zontik.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_48" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F2D9DD">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>slastyvdom.ru</span></div><img src="img/slasti-desk.webp" alt="Главная страница сайта Сласти в дом" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/slasti-mob.webp" alt="Сайт Сласти в дом на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>30</b><span class="since">работает с 24 ноября 2026</span></p>
-          <h3>Сласти в дом</h3>
-          <p class="who">Зоя, домашняя кондитерская с 2020 года: бисквитные и муссовые торты, капкейки, зефир, Петербург, Коломяги</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог десертов с ценами, плюсик добавляет позицию в заявку</li>
-            <li>Начинки в разрезе: кусочек торта на тарелке</li>
-            <li>Калькулятор веса торта по количеству гостей</li>
-            <li>Конструктор коробки зефира: гость сам раскладывает вкусы</li>
-            <li>Заявки в сообщения ВКонтакте, WhatsApp и MAX, два домена, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://slastyvdom.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_47" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#D9D4CA">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>newkitchenspb.ru</span></div><img src="img/kuhni-desk.webp" alt="Главная страница сайта Новые Кухни" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/kuhni-mob.webp" alt="Сайт Новые Кухни на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>31</b><span class="since">работает с 19 ноября 2026</span></p>
-          <h3>Новые Кухни</h3>
-          <p class="who">Антон, мебельная фабрика в Ленобласти: кухни по размерам, шкафы, прихожие и детские под ключ</p>
-          <p class="was"><b>Было:</b> проекты, цены и фото в группе ВКонтакте.</p>
-          <ul class="did">
-            <li>Калькулятор кухни: форма, размеры, цена и платёж в рассрочку</li>
-            <li>Каталог готовых проектов с ценами от 72 000 ₽ и кнопкой «Хочу такую»</li>
-            <li>Шкафы, прихожие и детские из альбомов группы</li>
-            <li>Фурнитура и материалы, этапы работы, адрес фабрики, частые вопросы</li>
-            <li>Хостинг клиента, HTTPS, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://newkitchenspb.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_46" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#E3D3E6">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-shcherbinka.ru</span></div><img src="img/shcherbinka-desk.webp" alt="Главная страница сайта Торты от Елены" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/shcherbinka-mob.webp" alt="Сайт Торты от Елены на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>32</b><span class="since">работает с 18 ноября 2026</span></p>
-          <h3>Торты от Елены</h3>
-          <p class="who">Елена, домашний кондитер: бисквитные и муссовые торты без мастики, бенто, пряники и мармеладные букеты, Щербинка и Остафьево</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте и мессенджеры, своего сайта не было.</p>
-          <ul class="did">
-            <li>Понятный прайс: торты, бенто, капкейки, пряники и букеты</li>
-            <li>Начинки с составом и расчётом цены по весу</li>
-            <li>Отдельный раздел свадебных тортов</li>
-            <li>Каталог работ, доставка и самовывоз, отзывы</li>
-            <li>Форма заявки и кнопка WhatsApp, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://torty-shcherbinka.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_45" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#EBD3BE">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>vkusbuket-koltushi.ru</span></div><img src="img/vkusbuket-desk.webp" alt="Главная страница сайта ВкусБукет" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/vkusbuket-mob.webp" alt="Сайт ВкусБукет на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>33</b><span class="since">работает с 17 ноября 2026</span></p>
-          <h3>ВкусБукет</h3>
-          <p class="who">Екатерина, вкусные букеты с 2022 года: из орехов и сухофруктов, клубника в шоколаде, корзины и боксы, Колтуши</p>
-          <p class="was"><b>Было:</b> заказы только через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог букетов с ценами из прайса</li>
-            <li>Сантиметровая лента: букет в масштабе рядом с листом А4 и цена</li>
-            <li>Подбор подарка под повод: учителю, маме, любимому, коллегам</li>
-            <li>Новогодний раздел, состав букетов, частые вопросы</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://vkusbuket-koltushi.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_44" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#FADDE6">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>shokolove36.ru</span></div><img src="img/shokolove-desk.webp" alt="Главная страница сайта Shokolove_36" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/shokolove-mob.webp" alt="Сайт Shokolove_36 на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>34</b><span class="since">работает с 29 ноября 2026</span></p>
-          <h3>Shokolove_36</h3>
-          <p class="who">Таня, детские и свадебные торты: ламбеты, торты с фигурками и цветами, бенто и трайфлы, Воронеж</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Витрина из 72 тортов с фильтром по поводу, у каждого ракурсы, начинка и вес</li>
-            <li>Калькулятор «Сколько стоит такой торт»: начинка, вес и цена сразу</li>
-            <li>Двадцать начинок с разрезом, составом и ценой за килограмм</li>
-            <li>Десерты и подарки, отзывы из группы, доставка, самовывоз и частые вопросы</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://shokolove36.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_42" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#FBE3E6">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-saburovo.ru</span></div><img src="img/saburovo-desk.webp" alt="Главная страница сайта Торты на заказ" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/saburovo-mob.webp" alt="Сайт Торты на заказ на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>35</b><span class="since">работает с 26 ноября 2026</span></p>
-          <h3>Торты на заказ</h3>
-          <p class="who">Валентина, торты и капкейки на заказ: ягоды, шоколадные подтёки, макаронс, Москва, Москворечье-Сабурово</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог тортов и капкейков с ценами, шесть начинок с описанием</li>
-            <li>Калькулятор «Сколько торта нужно»: кусочки, вес и цена по числу гостей</li>
-            <li>Доставка по Москве и самовывоз, частые вопросы, работы из группы</li>
-            <li>Режим мастера: Валентина сама меняет цены, тексты и фото</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://torty-saburovo.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_41" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#D6E3F1">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>konfetolia.ru</span></div><img src="img/konfetolia-desk.webp" alt="Главная страница сайта Конфетолия" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/konfetolia-mob.webp" alt="Сайт Конфетолия на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>36</b><span class="since">работает с 25 ноября 2026</span></p>
-          <h3>Конфетолия</h3>
-          <p class="who">Ольга, шоколатье: корпусные десерты в бельгийском шоколаде, Киндер Буэно оверсайз и «Картошечка», Кудрово</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Корпусные десерты с фото и описанием вкусов, отметки «в наличии» и «под заказ»</li>
-            <li>Конструктор набора: коробка на 4, 6 или 9 десертов, цена считается сразу</li>
-            <li>Корзина: весь заказ уходит одной заявкой, самовывоз с картой и доставка Яндекс курьером</li>
-            <li>Режим мастера: Ольга сама отмечает, каких вкусов нет в наличии</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://konfetolia.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_39" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F3D6E2">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-yasenevo.ru</span></div><img src="img/domik-desk.webp" alt="Главная страница сайта Сладкий домик" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/domik-mob.webp" alt="Сайт Сладкий домик на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>37</b><span class="since">работает с 25 ноября 2026</span></p>
-          <h3>Сладкий домик</h3>
-          <p class="who">Оксана, кондитер-декоратор: торты, 3D торты, бенто и капкейки, Москва, Ясенево</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>Форматы и цены: торт, 3D, бенто и пирожные, от чего считается цена</li>
-            <li>Начинки в разрезе по видам десертов и портфолио работ с фильтрами по поводам</li>
-            <li>Рассказ об Оксане, её диплом, отзывы покупателей и частые вопросы</li>
-            <li>Режим мастера: Оксана сама меняет тексты, цены, форматы и отзывы</li>
-            <li>Заявки сразу в сообщения ВКонтакте, свой домен, Яндекс Метрика и Вебмастер</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://torty-yasenevo.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_38" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F6DCE3">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-lomonosov.ru</span></div><img src="img/lomonosov-desk.webp" alt="Главная страница сайта Торты на заказ в Ломоносове" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/lomonosov-mob.webp" alt="Сайт Торты на заказ в Ломоносове на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>38</b><span class="since">работает с 14 ноября 2026</span></p>
-          <h3>Торты на заказ в Ломоносове</h3>
-          <p class="who">Анна, сертифицированный кондитер: торты с индивидуальным дизайном, бенто, капкейки, Ломоносов</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с 600 подписчиками и оценкой 5,0, своего сайта не было.</p>
-          <ul class="did">
-            <li>Нежный розовый дизайн, на первом экране её двухъярусный торт</li>
-            <li>Галерея только из её работ, фото Анна выбрала сама</li>
-            <li>Начинки и цены за килограмм, вкус в один клик попадает в заявку</li>
-            <li>Расчёт на гостей: ползунок, начинка, вес и цена сразу</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопка MAX, свой домен и Яндекс Метрика</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://torty-lomonosov.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_30" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F4E3DC">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>torty-yanino.ru</span></div><img src="img/yanino-desk.webp" alt="Главная страница сайта Торты Янино-1" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/yanino-mob.webp" alt="Сайт Торты Янино-1 на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>39</b><span class="since">работает с 14 ноября 2026</span></p>
-          <h3>Торты Янино-1</h3>
-          <p class="who">Лариса, торты на заказ 6 лет, бронзовый призёр международного конкурса</p>
-          <p class="was"><b>Было:</b> заказы через ВКонтакте, Telegram и Авито, своего сайта не было.</p>
-          <ul class="did">
-            <li>Меню с ценами: торты по весу, капкейки, трайфлы, рулеты и пряники</li>
-            <li>Расчёт на гостей: ползунок показывает вес торта и примерную цену</li>
-            <li>12 начинок в разрезе с составом и галерея её работ</li>
-            <li>Режим мастера: Лариса сама меняет цены и товары</li>
-            <li>Кнопки ВКонтакте, Telegram и WhatsApp, свой домен и Яндекс Метрика</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://torty-yanino.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_22" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#F6DDE0">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>margo-sladosti.ru</span></div><img src="img/margo-desk.webp" alt="Главная страница сайта Марго и сладости" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/margo-mob.webp" alt="Сайт Марго и сладости на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>40</b><span class="since">работает с 13 ноября 2026</span></p>
-          <h3>Марго и сладости</h3>
-          <p class="who">Маргарита, торты на заказ с 2013 года, Колпино</p>
-          <p class="was"><b>Было:</b> группа ВКонтакте с 1,8 тыс. подписчиков и больше 3 300 фото работ, но заказы только через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>Каталог с ценами: торт 2 300 ₽ за кг, ярусный 2 500 ₽, бенто, капкейки, сладкие подарки и фотопечать</li>
-            <li>Галерея работ с фильтрами: детские, свадебные, юбилейные, бенто, капкейки, подарки</li>
-            <li>Калькулятор веса: ползунок по числу гостей показывает вес, ярусы и примерную цену</li>
-            <li>20 начинок с описаниями и отдельно начинки для бенто и капкейков</li>
-            <li>Заявки сразу в сообщения ВКонтакте, кнопки MAX и WhatsApp, свой домен и Яндекс Метрика</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://margo-sladosti.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_17" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#E8E4FA">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>mikkitopt.ru</span></div><img src="img/mikkitopt-desk.webp" alt="Главная страница сайта Mikkitopt" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/mikkitopt-mob.webp" alt="Сайт Mikkitopt на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>41</b><span class="since">работает с 7 ноября 2026</span></p>
-          <h3>Mikkitopt</h3>
-          <p class="who">Катерина, торты, бенто и съедобные букеты, Невский район</p>
-          <p class="was"><b>Было:</b> заказы шли через маркетплейс Flowwow с его комиссией и через сообщения, своего сайта не было.</p>
-          <ul class="did">
-            <li>61 торт по разделам и цены сразу на виду</li>
-            <li>Бенто с вашей надписью: цвет, декор и текст видно сразу</li>
-            <li>38 съедобных букетов в 5 разделах, у каждого состав и размер</li>
-            <li>Конструктор разреза: корж, одна из 13 начинок и крем</li>
-            <li>Заявки во ВКонтакте, кнопки звонка и MAX, Яндекс Метрика и карточка в Яндекс Картах</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://mikkitopt.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_7" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-      <article class="case">
-        <div class="stage rv" style="--tint:#D9F0EF">
-          <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg>vremya-s-polzoy.ru</span></div><img src="img/vremya-desk.webp" alt="Главная страница сайта Время с пользой" width="1280" height="800" loading="lazy" decoding="async"></div>
-          <div class="ph"><img src="img/vremya-mob.webp" alt="Сайт Время с пользой на телефоне" width="440" height="952" loading="lazy" decoding="async"></div>
-        </div>
-        <div class="rv">
-          <p class="num"><b>42</b><span class="since">работает с 31 октября 2026</span></p>
-          <h3>Время с пользой</h3>
-          <p class="who">Анастасия Васильева, торты и десерты на заказ, Невский район</p>
-          <p class="was"><b>Было:</b> заказы через группу ВКонтакте, своего сайта не было.</p>
-          <ul class="did">
-            <li>54 работы в 6 разделах с ценами: детские, мужские, женские, 3D, бенто, десерты</li>
-            <li>15 начинок с фото в разрезе и составом</li>
-            <li>Калькулятор веса торта на число гостей с учётом доставки</li>
-            <li>Заявки сразу в личные сообщения ВКонтакте</li>
-            <li>Свой домен, Яндекс Вебмастер и Метрика</li>
-          </ul>
-          <div class="case-acts"><a class="btn btn-ink" href="https://vremya-s-polzoy.ru/" target="_blank" rel="noopener">Открыть сайт<svg class="ic"><use href="#i-out"/></svg></a><a class="btn btn-ghost" href="https://vk.ru/wall-242798044_2" target="_blank" rel="noopener">Кейс во ВКонтакте</a></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="price" style="padding-top:0">
+</section><section class="sec" id="price" style="padding-top:0">
   <div class="w">
     <div class="price rv">
       <div>
         <p class="eyebrow">Цена</p>
         <p class="big">4 000 ₽</p>
-        <p class="price-sub">Сайт-витрина под ключ. Платите после запуска, когда сайт уже работает на вашем домене и вам всё нравится.</p>
+        <p class="price-sub">Одностраничный сайт под ключ. Платите после запуска, когда сайт уже работает на вашем домене и вам всё нравится.</p>
         <a class="btn btn-mark" href="#start">Получить бесплатный макет</a>
       </div>
       <div>
@@ -1017,9 +1040,9 @@
         <ul class="inc">
           <li>Макет на ваших фото и ценах, бесплатно</li>
           <li>Все правки, пока сайт не понравится</li>
-          <li>Свой домен на первый год</li>
-          <li>Хостинг 300 ₽ в год</li>
-          <li>Обслуживание сайта первые 6 месяцев бесплатно, дальше 300 ₽ в месяц</li>
+          <li>Домен и хостинг на первый год</li>
+          <li>Режим мастера для замены цен и фотографий</li>
+          <li>Месяц бесплатных мелких правок после запуска</li>
           <li>Заявки с сайта сразу в сообщения ВКонтакте</li>
           <li>Кнопки звонка и мессенджеров: WhatsApp, MAX, Telegram</li>
           <li>Удобная версия для телефона</li>
@@ -1028,22 +1051,20 @@
       </div>
       <div class="notes">
         <div><b>6 000-8 000 ₽</b><span>сайт из нескольких страниц: мебель, услуги, большой каталог</span></div>
-        <div><b>400 ₽ в год</b><span>продление домена со второго года</span></div>
-        <div><b>Первые полгода бесплатно</b><span>мелкие правки: цены, фото, новые работы и начинки</span></div>
+        <div><b>700 ₽ в год</b><span>домен и хостинг со второго года</span></div>
+        <div><b>После первого месяца</b><span>дальнейшие правки по договорённости</span></div>
       </div>
     </div>
   </div>
-</section>
-
-<section class="sec" id="how" style="padding-top:0">
+</section><section class="sec" id="how" style="padding-top:0">
   <div class="w">
     <div class="sec-head rv">
       <p class="eyebrow">Как работаю</p>
       <h2>От сообщения до работающего сайта</h2>
     </div>
     <ol class="steps rv">
-      <li><span class="n">1</span><h3>Вы присылаете ссылку</h3><p>На группу ВКонтакте, магазин на Flowwow или Авито. Отдельно готовить ничего не нужно.</p></li>
-      <li><span class="n">2</span><h3>Макет, обычно за день</h3><p>Собираю сайт на ваших фото, ценах и начинках и присылаю ссылку. Смотрите прямо с телефона.</p></li>
+      <li><span class="n">1</span><h3>Вы присылаете ссылку</h3><p>На вашу группу ВКонтакте или каталог. Отдельно готовить ничего не нужно.</p></li>
+      <li><span class="n">2</span><h3>Макет, обычно за день</h3><p>Собираю сайт на ваших фото, ценах и описаниях и присылаю ссылку. Смотрите прямо с телефона.</p></li>
       <li><span class="n">3</span><h3>Правки</h3><p>Меняю тексты, фото, цены и цвета, пока вам всё не понравится. Правки входят в цену.</p></li>
       <li><span class="n">4</span><h3>Запуск и оплата</h3><p>Покупаю домен, подключаю заявки и Яндекс. Сайт работает, и только тогда вы платите.</p></li>
     </ol>
@@ -1056,9 +1077,7 @@
       </ol>
     </div>
   </div>
-</section>
-
-<section class="sec" id="more" style="padding-top:0">
+</section><section class="sec" id="more" style="padding-top:0">
   <div class="w">
     <div class="sec-head rv">
       <p class="eyebrow">Не только торты</p>
@@ -1088,9 +1107,7 @@
       </ul>
     </div>
   </div>
-</section>
-
-<section class="sec" id="faq" style="padding-top:0">
+</section><section class="sec" id="faq" style="padding-top:0">
   <div class="w faq-grid">
     <div class="faq-side rv">
       <p class="eyebrow">Вопросы</p>
@@ -1099,23 +1116,21 @@
     </div>
     <div class="faq rv">
       <details><summary>Почему оплата после запуска?</summary><p>Чтобы вы ничем не рисковали. Вы видите готовый сайт на своём домене, проверяете, как приходят заявки, и только потом платите. Если макет не понравится, ничего не должны.</p></details>
-      <details><summary>Нужно ли платить за хостинг?</summary><p>Да, хостинг стоит 300 ₽ в год. Со второго года ещё нужно продлевать домен, это 400 ₽ в год.</p></details>
-      <details><summary>Что входит в обслуживание?</summary><p>Слежу, чтобы сайт работал, исправляю поломки и вношу небольшие правки: цены, начинки, фото. Первые 6 месяцев обслуживание бесплатное, дальше 300 ₽ в месяц.</p></details>
+      <details><summary>Нужно ли платить за хостинг?</summary><p>Первый год уже входит в стоимость сайта. Со второго года хостинг стоит 300 ₽ в год, продление домена ещё 400 ₽. Всего 700 ₽ в год.</p></details>
+      <details><summary>Что входит в обслуживание?</summary><p>Слежу, чтобы сайт работал, исправляю поломки и вношу небольшие правки: цены, начинки, фото. Первый месяц мелкие правки бесплатны. Дальше договариваемся отдельно.</p></details>
       <details><summary>Как приходят заявки?</summary><p>Посетитель заполняет форму на сайте, и заявка сразу приходит вам в личные сообщения ВКонтакте. На сайте ещё есть кнопки звонка и мессенджеров, чтобы клиент написал так, как ему удобно.</p></details>
-      <details><summary>Смогу потом поменять цены и фото?</summary><p>Да. Напишите мне, что поменять. Первые полгода мелкие правки бесплатно: цены, фото, новые торты и начинки.</p></details>
-      <details><summary>Где взять фото и тексты?</summary><p>Беру из вашей группы ВКонтакте, Flowwow или Авито. Если захотите что-то заменить, пришлёте новые фото, я поставлю.</p></details>
+      <details><summary>Смогу потом поменять цены и фото?</summary><p>Да. В режиме мастера вы сами меняете цены и фотографии с телефона. Если нужна помощь, напишите мне.</p></details>
+      <details><summary>Где взять фото и тексты?</summary><p>Возьму материалы из вашей группы ВКонтакте или из файлов, которые вы пришлёте. Если захотите что-то заменить, пришлёте новые фото, я поставлю.</p></details>
       <details><summary>Сайт будет в Яндексе?</summary><p>Подключаю Яндекс Вебмастер, отправляю сайт на индексацию и ставлю Метрику, чтобы было видно, сколько людей заходит. Могу помочь завести карточку в Яндекс Картах. Первые места в поиске не обещаю: они зависят от конкуренции и времени.</p></details>
-      <details><summary>У меня не кондитерская. Сделаете?</summary><p>Да: мебель, кафе, кейтеринг, мастерские, салоны. Одностраничный сайт стоит 4 000 ₽, сайт из нескольких страниц 6 000-8 000 ₽. Точную цену скажу, когда посмотрю вашу группу.</p></details>
+      <details><summary>Сколько стоит большой каталог?</summary><p>Одностраничный сайт стоит 4 000 ₽, сайт из нескольких страниц 6 000-8 000 ₽. Точную цену скажу, когда посмотрю вашу группу.</p></details>
     </div>
   </div>
-</section>
-
-<section class="sec start" id="start">
+</section><section class="sec start" id="start">
   <div class="w start-grid">
     <div class="start-text rv">
       <p class="eyebrow">Бесплатный макет</p>
       <h2>Пришлите ссылку на группу, соберу макет на ваших фото</h2>
-      <p>Ни к чему не обязывает: если макет не понравится, просто скажите нет.</p>
+      <p>Посмотреть макет можно бесплатно. Решение о запуске примете после просмотра.</p>
       <div class="me"><img src="img/leonti.webp" alt="Леонтий Наумов" width="64" height="64" loading="lazy"><div><b>Леонтий Наумов</b><span>делаю сайты сам и сам отвечаю на сообщения</span></div></div>
       <div class="direct">
         <a class="btn btn-ink" href="https://vk.me/club242798044" target="_blank" rel="noopener">Написать во ВКонтакте</a>
@@ -1131,7 +1146,7 @@
         <label>Имя<input name="name" autocomplete="given-name"></label>
         <label>Телефон<input name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel"></label>
       </div>
-      <label><span>Что важно на сайте <i>(необязательно)</i></span><textarea name="comment" rows="3" placeholder="Например: каталог тортов с ценами и калькулятор"></textarea></label>
+      <label><span>Что важно на сайте <i>(необязательно)</i></span><textarea name="comment" rows="3" placeholder="Например, каталог с ценами и расчёт заказа"></textarea></label>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn-acc" id="send" type="submit">Получить бесплатный макет</button>
       <p class="err" id="err" role="alert"></p>
@@ -1152,46 +1167,6 @@
 
 <div class="float" id="float"><a class="btn btn-ghost" href="https://vk.me/club242798044" target="_blank" rel="noopener">ВКонтакте</a><a class="btn btn-acc" href="#start">Бесплатный макет</a></div>
 
-<script>
-// Flower mode: leontiweb.ru/cvety (outreach to florists) opens /?...&for=cvety.
-// Florist headline and phones, bouquet cases right under the first screen, bouquet sites on top of the board.
-(() => {
-  if (new URLSearchParams(location.search).get("for") === "konditery") {
-    document.title = "Леонтий Наумов — сайты для кондитеров";
-    document.querySelector(".hero h1").innerHTML = "Сайты для <mark>кондитеров</mark> в&nbsp;любом городе";
-  }
-  if (!/[?&]for=cvety\b/.test(location.search)) return;
-  const FL = ["malinka-zefir.ru", "lutiki-bukety.ru", "dari-ne-cvety.ru", "mikkitopt.ru", "vkusbuket-koltushi.ru", "shokodar.ru", "topbuket63.ru", "sladkaya-elli.ru"];
-  document.documentElement.classList.add("fl");
-  document.title = "Леонтий Наумов: сайты для флористов и цветочных магазинов в любом городе";
-  document.querySelector(".hero h1").innerHTML = "Сайты для <mark>флористов</mark> и&nbsp;цветочных магазинов в&nbsp;любом городе";
-  document.querySelector(".hero .lead").textContent = "Сначала соберу бесплатный макет на ваших букетах и ценах. Понравится, запущу сайт на вашем домене, и только потом вы платите. Работаю удалённо с любым городом: всё общение во ВКонтакте или мессенджере.";
-  const fan = ["lutiki", "malinka", "dari", "mikkitopt"];
-  document.querySelectorAll(".fan .ph img").forEach((im, i) => { im.src = "img/" + fan[i] + "-mob.webp"; });
-  // cases: bouquet ones first, renumbered
-  const cases = document.querySelector(".cases"), list = [...cases.querySelectorAll("article.case")];
-  const fl = FL.map(d => list.find(c => c.querySelector('.case-acts a[href="https://' + d + '/"]'))).filter(Boolean);
-  fl.slice().reverse().forEach(c => cases.prepend(c));
-  cases.querySelectorAll("article.case .num b").forEach((b, i) => { b.textContent = String(i + 1).padStart(2, "0"); });
-  const works = document.getElementById("works"), head = works.querySelector(".sec-head");
-  head.querySelector(".eyebrow").textContent = "Сайты для букетов";
-  head.querySelector("h2").textContent = "Букетные сайты, которые уже работают";
-  head.querySelector(".sub").textContent = "Четыре сайта для мастеров букетов: каталог с ценами, конструктор букета и заявки прямо в сообщения ВКонтакте. Все сайты открываются, можно посмотреть с телефона. Ниже остальные работы.";
-  // works section goes right after the first screen, before the client board
-  document.getElementById("hero").after(works);
-  // board: bouquet sites on top
-  const board = document.querySelector(".board"), hd = board.querySelector(".board-h");
-  [...board.querySelectorAll("a.row")].filter(a => FL.includes(a.hostname)).reverse().forEach(a => hd.after(a));
-})();
-</script>
-<script src="/portfolio.js"></script>
-<script>
-document.querySelectorAll(".board-more").forEach(b => b.addEventListener("click", () => {
-  const bd = b.closest(".board"), open = bd.classList.toggle("open"), n = bd.querySelectorAll("a.row").length;
-  b.firstChild.textContent = open ? "Свернуть список" : "Показать все сайты (" + n + ")";
-  b.setAttribute("aria-expanded", open);
-  if (!open) bd.scrollIntoView({block: "start", behavior: "smooth"});
-}));
-</script>
+<script src="portfolio.js?v=2412"></script>
 </body>
 </html>

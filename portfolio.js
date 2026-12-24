@@ -5,6 +5,35 @@
   const onScroll = () => top.classList.toggle("sc", scrollY > 8);
   addEventListener("scroll", onScroll, {passive: true}); onScroll();
 
+  const frames = Array.from(document.querySelectorAll('.frame'));
+  let current = 0;
+  document.querySelectorAll('button[data-step]').forEach(button => button.addEventListener('click', () => {
+    frames[current].hidden = true;
+    current = (current + Number(button.dataset.step) + frames.length) % frames.length;
+    frames[current].hidden = false;
+  }));
+  function expand(button, parent, collapsed, expanded) {
+    if (!button) return;
+    button.addEventListener('click', () => {
+      const open = parent.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(open));
+      button.firstChild.textContent = open ? expanded : collapsed;
+      if (!open) parent.scrollIntoView({block:'start'});
+    });
+  }
+  expand(document.querySelector('.board-more'),document.querySelector('.board'),'Показать все сайты (45)','Свернуть список');
+  expand(document.querySelector('.all-cases'),$('works'),'Показать ещё 42 проекта','Свернуть проекты');
+  const {variant,niche} = window.originData || {variant:'none'};
+  const variantName = {a:'А',b:'Б',c:'В'}[variant];
+  if (variantName) {
+    for (const a of document.querySelectorAll('a[href^="/"]')) {
+      if (a.origin !== location.origin) continue;
+      const link = new URL(a.href);
+      link.searchParams.set('msg',variant);
+      link.searchParams.set('niche',niche);
+      a.href = link;
+    }
+  }
   // reveal on scroll
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold: .12, rootMargin: "0px 0px -40px 0px"});
@@ -23,7 +52,7 @@
     const a = e.target.closest ? e.target.closest("a[href]") : null; if (!a) return;
     const h = a.getAttribute("href"), place = a.closest(".board") ? "board" : (a.closest("[id]") || {}).id || "";
     if (h === "#start") goal("cta", {place});
-    else if (clients.has(a.hostname)) goal("client_site", {site: a.hostname, place});
+    else if (clients.has(a.hostname)) goal("client_site", {site: a.hostname, project: a.pathname, place});
     else if (/^tel:/.test(h) || /^(vk\.me|wa\.me|t\.me)$/.test(a.hostname)) goal("contact", {via: /^tel:/.test(h) ? "phone" : a.hostname, place});
   });
   // visitors who came by the outreach link (leontiweb.ru/raboty adds these tags)
@@ -38,7 +67,7 @@
     e.target.value = d ? `+7 (${p[0]}${p[0].length === 3 ? ") " : ""}${p[1]}${p[1].length === 3 ? "-" : ""}${p[2]}${p[2].length === 2 ? "-" : ""}${p[3]}` : "";
   });
   form.addEventListener("submit", async e => {
-    e.preventDefault();
+    e.preventDefault(); if (btn.disabled || btn.hidden) return;
     const link = form.link.value.trim(), name = form.name.value.trim(), phone = form.phone.value, comment = form.comment.value.trim();
     if (link.length < 4) { err.textContent = "Вставьте ссылку на группу или магазин"; form.link.focus(); return; }
     if (name.length < 2) { err.textContent = "Напишите, как к вам обращаться"; form.name.focus(); return; }
@@ -49,7 +78,7 @@
     const ctl = window.AbortController ? new AbortController() : null, timer = setTimeout(() => ctl && ctl.abort(), 20000);
     try {
       const res = await fetch(LEAD_URL, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, signal: ctl ? ctl.signal : undefined,
-        body: JSON.stringify({site: location.hostname, name, phone, details: `Портфолио${document.body.dataset.subject ? " · " + document.body.dataset.subject : ""}${fromOutreach ? " (из рассылки ВК" + (/[?&]for=cvety\b/.test(location.search) ? ", цветы" : "") + ")" : ""}, бесплатный макет: ${link}`, comment, website: form.website.value})});
+        body: JSON.stringify({site: location.hostname, name, phone, details: `Портфолио${document.body.dataset.subject ? " · " + document.body.dataset.subject : ""}${fromOutreach ? " (из рассылки ВК)" : ""}${variantName ? " · " + niche + " · вариант " + variantName : ""}, бесплатный макет: ${link}`, comment, website: form.website.value})});
       sent = (await res.json()).ok === true;
     } catch (x) {}
     clearTimeout(timer);
