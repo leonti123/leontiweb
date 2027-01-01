@@ -122,7 +122,10 @@
       work.querySelector('h3').removeAttribute('id');
       cases.append(work);
     });
-    const cards = new Map(works.map(work => {
+    // Chrome can fetch even detached image clones. Build only the current page.
+    const cards = new Map();
+    function cardFor(work) {
+      if (cards.has(work)) return cards.get(work);
       const card = document.createElement('button');
       card.className = 'preview';
       card.setAttribute('aria-haspopup','dialog');
@@ -130,6 +133,8 @@
       const shot = stage.querySelector('img').cloneNode();
       shot.alt = '';
       shot.decoding = 'auto';
+      shot.fetchPriority = 'low';
+      shot.loading = 'eager';
       card.style.cssText = stage.style.cssText;
       const label = document.createElement('b'), hint = document.createElement('span');
       label.textContent = title;
@@ -137,19 +142,15 @@
       card.append(shot,label,hint);
       phoneShots.set(card, stage.querySelector('.ph img'));
       card.onclick = () => open(work);
-      return [work,card];
-    }));
+      cards.set(work,card);
+      return card;
+    }
     function render() {
       const start = page * count;
       warmShots?.disconnect();
-      const visible = selection.slice(start,start+count).map(w => cards.get(w));
+      const visible = selection.slice(start,start+count).map(cardFor);
       grid.replaceChildren(...visible);
-      for (const card of visible) {
-        const image = card.querySelector('img');
-        image.fetchPriority = 'low';
-        image.loading = 'eager';
-        warmShots?.observe(card);
-      }
+      for (const card of visible) warmShots?.observe(card);
       prev.disabled = page === 0;
       next.disabled = start + count >= selection.length;
       pager.hidden = prev.disabled && next.disabled;
