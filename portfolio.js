@@ -97,6 +97,19 @@
     const count = 6;
     cases.hidden = true;
     filters.hidden = grid.hidden = false;
+    // Fetch phone shots as their cards approach the viewport, before opening a case.
+    const phoneShots = new WeakMap();
+    const warmShots = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+      for (const {target, isIntersecting} of entries) {
+        if (!isIntersecting) continue;
+        warmShots.unobserve(target);
+        const phone = phoneShots.get(target);
+        if (phone) {
+          phone.fetchPriority = 'low';
+          phone.loading = 'eager';
+        }
+      }
+    }, {rootMargin:'520px'}) : null;
     function open(work) {
       work.querySelector('h3').id = 'project-title';
       modal.append(work);
@@ -116,17 +129,27 @@
       const stage = work.querySelector('.stage'), title = work.querySelector('h3').textContent;
       const shot = stage.querySelector('img').cloneNode();
       shot.alt = '';
+      shot.decoding = 'auto';
       card.style.cssText = stage.style.cssText;
       const label = document.createElement('b'), hint = document.createElement('span');
       label.textContent = title;
       hint.textContent = work.querySelector('.rev') ? 'Проект и отзыв ↗' : 'Подробнее ↗';
       card.append(shot,label,hint);
+      phoneShots.set(card, stage.querySelector('.ph img'));
       card.onclick = () => open(work);
       return [work,card];
     }));
     function render() {
       const start = page * count;
-      grid.replaceChildren(...selection.slice(start,start+count).map(w => cards.get(w)));
+      warmShots?.disconnect();
+      const visible = selection.slice(start,start+count).map(w => cards.get(w));
+      grid.replaceChildren(...visible);
+      for (const card of visible) {
+        const image = card.querySelector('img');
+        image.fetchPriority = 'low';
+        image.loading = 'eager';
+        warmShots?.observe(card);
+      }
       prev.disabled = page === 0;
       next.disabled = start + count >= selection.length;
       pager.hidden = prev.disabled && next.disabled;
@@ -144,6 +167,12 @@
       page = 0;
       selection = works.filter(w => w.dataset.kinds.split(' ').includes(button.dataset.kind));
       render();
+    });
+    document.querySelectorAll('a[href="#works"]').forEach(link => {
+      link.addEventListener('click', () => {
+        const kind = link.classList.contains('review-link') ? '8' : '0';
+        filters.querySelector('[data-kind="' + kind + '"]').click();
+      });
     });
     render();
   }
