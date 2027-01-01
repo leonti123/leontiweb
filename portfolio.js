@@ -62,6 +62,7 @@
 
   const receipt = $('receipt');
   if (receipt) {
+    receipt.querySelector('a[href="#start"]')?.addEventListener('click', () => receipt.close());
     for (const button of document.querySelectorAll('.receipt')) {
       if (!receipt.showModal) { button.hidden = true; continue; }
       button.onclick = () => {
@@ -110,16 +111,39 @@
         }
       }
     }, {rootMargin:'520px'}) : null;
+    // Use the original screenshots for both the overview and full-size views.
+    const zoom = document.createElement('button');
+    zoom.className = 'zoom-shot';
+    function magnify(enabled) {
+      zoom.textContent = enabled ? 'Уместить по ширине' : 'Увеличить снимок';
+      zoom.setAttribute('aria-pressed', String(enabled));
+      zoom.closest('.stage').classList.toggle('enlarged', enabled);
+    }
+    zoom.onclick = () => magnify(zoom.getAttribute('aria-pressed') !== 'true');
+    function showView(view) {
+      modal.dataset.view = view;
+      for (const control of modal.querySelectorAll('[data-view]')) {
+        control.setAttribute('aria-pressed', String(control.dataset.view === view));
+      }
+      magnify(false);
+      modal.scrollTop = 0;
+    }
+    for (const control of modal.querySelectorAll('button[data-view]')) {
+      control.onclick = () => showView(control.dataset.view);
+    }
     function open(work) {
       work.querySelector('h3').id = 'project-title';
+      work.querySelector('.stage').prepend(zoom);
       modal.append(work);
+      showView('case');
       modal.showModal();
       modal.scrollTop = 0;
     }
-    modal.querySelector('button').onclick = () => modal.close();
+    modal.querySelector('.dismiss').onclick = () => modal.close();
     modal.addEventListener('close', () => {
       const work = modal.querySelector('.case');
       work.querySelector('h3').removeAttribute('id');
+      zoom.remove();
       cases.append(work);
     });
     // Chrome can fetch even detached image clones. Build only the current page.
@@ -130,16 +154,23 @@
       card.className = 'preview';
       card.setAttribute('aria-haspopup','dialog');
       const stage = work.querySelector('.stage'), title = work.querySelector('h3').textContent;
-      const shot = stage.querySelector('img').cloneNode();
+      const shot = new Image();
+      shot.loading = 'lazy';
       shot.alt = '';
       shot.decoding = 'auto';
       shot.fetchPriority = 'low';
-      shot.loading = 'eager';
+      shot.src = stage.querySelector('.browser img').src;
       card.style.cssText = stage.style.cssText;
       const label = document.createElement('b'), hint = document.createElement('span');
       label.textContent = title;
-      hint.textContent = work.querySelector('.rev') ? 'Проект и отзыв ↗' : 'Подробнее ↗';
-      card.append(shot,label,hint);
+      hint.textContent = work.querySelector('.rev') ? 'Кейс и отзыв →' : 'Открыть кейс →';
+      card.append(shot,label);
+      if (work.dataset.feature) {
+        const feature = document.createElement('small');
+        feature.textContent = work.dataset.feature;
+        card.append(feature);
+      }
+      card.append(hint);
       phoneShots.set(card, stage.querySelector('.ph img'));
       card.onclick = () => open(work);
       cards.set(work,card);

@@ -107,3 +107,56 @@ body{background:var(--paper)}
 .price .notes span,.price-sub{color:#c8dfd9}
 .price .inc li:before{content:'✓';background:#b8f1dc24;color:var(--mint);display:grid;place-items:center;font:700 14px/1 Onest,sans-serif}
 .faq summary:after{content:'+';display:grid;place-items:center;font:400 22px/1 Onest,sans-serif;background:var(--paper2);color:var(--ink)}
+
+/* Gallery */
+.catalog .preview{display:flex;flex-direction:column;align-items:flex-start}
+.preview small{font-size:16px;line-height:1.35;color:#173b3e;margin:5px 0 12px;text-wrap:pretty}
+.preview span{font-size:15px;margin-top:auto;padding:0;text-decoration:underline;text-decoration-color:#082f3555;text-underline-offset:4px}
+.preview:hover span{ text-decoration-color:currentColor }
+.preview:focus-visible,.project-tools :focus-visible,.zoom-shot:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.project-tools{position:sticky;top:0;z-index:4;background:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:8px}
+.project-tools .dismiss{position:static;flex:none;margin:0}
+.project-tools .switch button{min-height:40px}
+#project .case{padding-top:8px}
+#project .zoom-shot{display:none}
+#project:is([data-view=phone],[data-view=desktop]) .case{display:flex;flex-direction:column;align-items:stretch;gap:28px}
+#project:is([data-view=phone],[data-view=desktop]) .case>div:last-child{width:min(100%,660px);margin-inline:auto}
+#project:is([data-view=phone],[data-view=desktop]) .stage{padding:0;border-radius:12px;background:none}
+#project[data-view=phone] .browser,#project[data-view=desktop] .ph,#project[data-view=desktop] .bar{display:none}
+#project[data-view=phone] .stage .ph{
+ position:static;transform:none;width:min(100%,420px);aspect-ratio:auto;background:transparent;
+ border-radius:12px;box-shadow:none;padding:0;overflow:hidden;margin:auto
+}
+#project[data-view=phone] .ph:before{display:none}
+#project[data-view=phone] .stage .ph img{display:block;height:auto;border-radius:0}
+#project[data-view=desktop] .browser{overflow-x:auto;border-radius:12px;box-shadow:none}
+#project[data-view=desktop] .browser img{width:100%;height:auto;aspect-ratio:auto}
+.return-demo{display:block;cursor:pointer;background:none;color:var(--acc);font:inherit;font-weight:500;border:0;min-height:44px;margin:6px auto 0}
+.message .btn-mark{font-weight:700}
+@media(max-width:900px){
+ #project[data-view=desktop] .zoom-shot{display:block;margin:0 auto 10px;padding:0 12px;min-height:42px;border-radius:24px;color:var(--acc);border:1px solid var(--line);font-size:15px;cursor:pointer;background:white}
+ #project[data-view=desktop] .enlarged .browser img{width:1080px;max-width:none}
+}
+@media(max-width:640px){
+ .project-tools{padding:10px 12px}
+ .project-tools .switch button{padding:0 11px;font-size:14px}
+ #project[data-view=phone] .case,#project[data-view=desktop] .case{padding:0 12px 28px}
+ #project[data-view=case] .stage{padding:15px 15px 36px}
+ .message .btn-mark{font-size:15px;padding-inline:8px}
+ .orbit i:last-child{width:19px;top:99%}
+}
+@media(max-width:365px){
+ .project-tools{gap:4px;padding-inline:8px}
+ .project-tools .switch button{padding:0 7px;font-size:13px}
+}
+@media(min-width:901px){
+ #project[data-view=phone] .case{display:grid;grid-template-columns:1fr 1.2fr;align-items:start;gap:40px}
+}
+@media(max-width:570px){
+ #project{width:100%;max-width:100%;height:100dvh;max-height:100dvh;border-radius:0}
+ #project .project-tools{border-bottom:1px solid var(--line);margin-bottom:10px}
+ #project[data-view=phone] .case{padding-inline:0}
+ #project[data-view=phone] .case>div:last-child{padding:0 18px}
+ #project[data-view=phone] .stage,#project[data-view=phone] .stage .ph{border-radius:0}
+ #project[data-view=case] .stage .ph{width:23vw;max-width:100px;right:-4px}
+}
